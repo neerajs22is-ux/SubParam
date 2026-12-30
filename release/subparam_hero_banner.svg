@@ -1,113 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="SubToken - SubParam Editorial Monograph Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="SubToken - SubParam">
   <defs>
-    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
-      <feComponentTransfer in="mono" result="faint">
-        <feFuncA type="linear" slope="0.025"/>
-      </feComponentTransfer>
-      <feBlend in="SourceGraphic" in2="faint" mode="multiply"/>
-    </filter>
+    <linearGradient id="velvet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141312"/>
+      <stop offset="100%" stop-color="#0D0C0B"/>
+    </linearGradient>
+    <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#C8A97E" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E7D3B3" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#C8A97E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="softStage" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#29241E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0D0C0B" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <!-- Double-Bezel Outer Shell (Machined Warm Stone Tray) -->
-  <rect x="0" y="0" width="1200" height="360" rx="22" fill="#EFEAE0"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.25" fill="none" stroke="#DDD6C8" stroke-width="1.5"/>
+  <!-- Grand Matte Obsidian Canvas -->
+  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#velvet)"/>
+  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#softStage)"/>
 
-  <!-- Double-Bezel Inner Core (Archival Warm Parchment Plate) -->
-  <rect x="10" y="10" width="1180" height="340" rx="14" fill="#FDFBF7" filter="url(#paperGrain)"/>
-  <rect x="10.5" y="10.5" width="1179" height="339" rx="13.5" fill="none" stroke="#E5DFD3" stroke-width="1"/>
+  <!-- Architectural Double Hairline Frame -->
+  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="#2D2A26" stroke-width="1.5"/>
+  <rect x="14" y="14" width="1172" height="372" rx="11" fill="none" stroke="#24211E" stroke-width="1"/>
 
-  <!-- Subtle Vertical Editorial Split Hairline -->
-  <line x1="744" y1="36" x2="744" y2="324" stroke="#E8E2D6" stroke-width="1"/>
+  <!-- Centered Grand-Opening Typography -->
+  <g text-anchor="middle">
+    <!-- Eyebrow -->
+    <text x="600" y="88" fill="#C8A97E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="4.5">SUBTOKEN  ·  RELEASE 01  ·  APACHE 2.0</text>
 
-  <!-- LEFT 62%: EDITORIAL TYPOGRAPHY -->
-  <g transform="translate(56, 0)">
-    <!-- Eyebrow Metadata (Wide-Tracked Monospace, Zero Pill Clutter) -->
-    <text x="0" y="64" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">SUBTOKEN RESEARCH  ·  RELEASE 01  ·  APACHE 2.0</text>
+    <!-- Monumental Serif Wordmark -->
+    <text x="600" y="196" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="96" font-weight="700" letter-spacing="-1.5">SubParam</text>
 
-    <!-- Massive Editorial Serif Title -->
-    <text x="0" y="140" fill="#1C1917" font-family="Georgia, 'Times New Roman', Times, serif" font-size="66" font-weight="700" letter-spacing="-1.5">SubParam<tspan dx="18" fill="#9A3412" font-size="25" font-style="italic" font-weight="400" letter-spacing="0">by SubToken</tspan></text>
+    <!-- Clean High-Contrast Subtitle -->
+    <text x="600" y="246" fill="#D6D3D1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" font-weight="400">BharatGen's 17B Param2 MoE, compressed to 9.00 GiB across 22 Indian languages</text>
 
-    <!-- Crisp 2-Line Editorial Deck -->
-    <text x="2" y="182" fill="#44403C" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="400">dKL-probed 9.00 GiB GGUF for BharatGen's 17B Param2 MoE.</text>
-    <text x="2" y="207" fill="#57534E" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400">22 Indian languages, verified across 29,296 rows and live GPU meters.</text>
+    <!-- Tapered Architectural Gold Rule -->
+    <rect x="160" y="286" width="880" height="1.5" fill="url(#goldRule)"/>
 
-    <!-- Hairline Rule Above Editorial Metrics -->
-    <line x1="0" y1="238" x2="644" y2="238" stroke="#E8E2D6" stroke-width="1"/>
-
-    <!-- 3 Whisper-Quiet Typographic Metrics (No Boxes, Pure Swiss Grid) -->
-    <!-- Metric 1 -->
-    <g transform="translate(0, 264)">
-      <text x="0" y="0" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">FOOTPRINT</text>
-      <text x="0" y="32" fill="#1C1917" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-weight="700">9.00 GiB</text>
-      <text x="0" y="52" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">-72.3% vs 32.45 GiB bf16</text>
-    </g>
-
-    <line x1="214" y1="254" x2="214" y2="318" stroke="#E8E2D6" stroke-width="1"/>
-
-    <!-- Metric 2 -->
-    <g transform="translate(236, 264)">
-      <text x="0" y="0" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">INDIC 8K DRIFT</text>
-      <text x="0" y="32" fill="#9A3412" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-weight="700">0.0456</text>
-      <text x="0" y="52" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">-43.8% vs stock Q4_K_M</text>
-    </g>
-
-    <line x1="444" y1="254" x2="444" y2="318" stroke="#E8E2D6" stroke-width="1"/>
-
-    <!-- Metric 3 -->
-    <g transform="translate(466, 264)">
-      <text x="0" y="0" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">LIVE TELEMETRY</text>
-      <text x="0" y="32" fill="#1C1917" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-weight="700">118.8 tok/s</text>
-      <text x="0" y="52" fill="#78716C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">47.91 W L4 · 48.3 on 6 GB</text>
-    </g>
-  </g>
-
-  <!-- RIGHT 38%: RECESSED SPECIMEN PLATE (FRONT-LOADED SENSITIVITY PROFILE blk.1..20) -->
-  <g transform="translate(778, 36)">
-    <!-- Subtle Recessed Linen Specimen Plate -->
-    <rect x="0" y="0" width="382" height="288" rx="10" fill="#F5F1E8" stroke="#E6DFD2" stroke-width="1"/>
-
-    <!-- Specimen Header -->
-    <text x="22" y="28" fill="#57534E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">FIG. 01 · LAYER SENSITIVITY</text>
-    <text x="360" y="28" text-anchor="end" fill="#9A3412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">blk.1 - blk.20</text>
-    <line x1="22" y1="39" x2="360" y2="39" stroke="#E5DFD3" stroke-width="1"/>
-
-    <!-- 20 Horizontal Precision Bars (Real Front-Loaded Sensitivity Profile, Peaking at blk.4) -->
-    <g transform="translate(22, 52)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">
-      <!-- Protected Early Layers blk.1..9 (Warm Terracotta / Burnt Sienna) -->
-      <text x="0" y="8" fill="#78716C">01</text><rect x="24" y="0" width="212" height="7" rx="1.5" fill="#C2410C"/>
-      <text x="0" y="19" fill="#78716C">02</text><rect x="24" y="11" width="198" height="7" rx="1.5" fill="#C2410C"/>
-      <text x="0" y="30" fill="#78716C">03</text><rect x="24" y="22" width="176" height="7" rx="1.5" fill="#B45309"/>
-      <text x="0" y="41" fill="#9A3412" font-weight="700">04</text><rect x="24" y="33" width="246" height="7" rx="1.5" fill="#9A3412"/>
-      <text x="278" y="40" fill="#9A3412" font-size="9" font-weight="700">PEAK</text>
-      <text x="0" y="52" fill="#78716C">05</text><rect x="24" y="44" width="188" height="7" rx="1.5" fill="#B45309"/>
-      <text x="0" y="63" fill="#78716C">06</text><rect x="24" y="55" width="164" height="7" rx="1.5" fill="#B45309"/>
-      <text x="0" y="74" fill="#78716C">07</text><rect x="24" y="66" width="152" height="7" rx="1.5" fill="#C26A2B"/>
-      <text x="0" y="85" fill="#78716C">08</text><rect x="24" y="77" width="140" height="7" rx="1.5" fill="#C26A2B"/>
-      <text x="0" y="96" fill="#78716C">09</text><rect x="24" y="88" width="128" height="7" rx="1.5" fill="#C26A2B"/>
-
-      <!-- Transition Layers blk.10..12 (Muted Warm Stone) -->
-      <text x="0" y="107" fill="#A8A29E">10</text><rect x="24" y="99" width="102" height="7" rx="1.5" fill="#A8A29E"/>
-      <text x="0" y="118" fill="#A8A29E">11</text><rect x="24" y="110" width="94" height="7" rx="1.5" fill="#A8A29E"/>
-      <text x="0" y="129" fill="#A8A29E">12</text><rect x="24" y="121" width="84" height="7" rx="1.5" fill="#78716C"/>
-
-      <!-- Compressible Deep Layers blk.13..20 (Quiet Editorial Sage / Teal) -->
-      <text x="0" y="140" fill="#78716C">13</text><rect x="24" y="132" width="76" height="7" rx="1.5" fill="#0F766E"/>
-      <text x="0" y="151" fill="#78716C">14</text><rect x="24" y="143" width="68" height="7" rx="1.5" fill="#0F766E"/>
-      <text x="0" y="162" fill="#78716C">15</text><rect x="24" y="154" width="62" height="7" rx="1.5" fill="#0F766E"/>
-      <text x="0" y="173" fill="#78716C">16</text><rect x="24" y="165" width="58" height="7" rx="1.5" fill="#115E59"/>
-      <text x="0" y="184" fill="#78716C">17</text><rect x="24" y="176" width="52" height="7" rx="1.5" fill="#115E59"/>
-      <text x="0" y="195" fill="#78716C">18</text><rect x="24" y="187" width="46" height="7" rx="1.5" fill="#115E59"/>
-      <text x="0" y="206" fill="#78716C">19</text><rect x="24" y="198" width="44" height="7" rx="1.5" fill="#115E59"/>
-      <text x="0" y="217" fill="#78716C">20</text><rect x="24" y="209" width="78" height="7" rx="1.5" fill="#0F766E"/>
-    </g>
-
-    <!-- Specimen Legend Footer -->
-    <line x1="22" y1="268" x2="360" y2="268" stroke="#E5DFD3" stroke-width="1"/>
-    <rect x="22" y="275" width="8" height="5" rx="1" fill="#9A3412"/>
-    <text x="35" y="280" fill="#57534E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">Protect early (Q4_K / IQ4_XS)</text>
-    <rect x="220" y="275" width="8" height="5" rx="1" fill="#0F766E"/>
-    <text x="233" y="280" fill="#57534E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">Compress deep (IQ3_S)</text>
+    <!-- Large, Effortlessly Readable Bottom Signature Line -->
+    <text x="600" y="336" fill="#FAF8F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="600" letter-spacing="0.4">
+      <tspan fill="#E7D3B3">9.00 GiB</tspan><tspan fill="#A8A29E"> (-72.3%)</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">-43.8%</tspan><tspan fill="#A8A29E"> Indic KLD</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">118.8 tok/s</tspan><tspan fill="#A8A29E"> @ 47.9 W</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">29,296</tspan><tspan fill="#A8A29E"> Evals</tspan>
+    </text>
   </g>
 </svg>
