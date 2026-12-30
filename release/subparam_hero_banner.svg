@@ -1,47 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="SubToken - SubParam">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SubToken - SubParam">
   <defs>
-    <linearGradient id="velvet" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#141312"/>
-      <stop offset="100%" stop-color="#0D0C0B"/>
+    <linearGradient id="indigoStage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#111C3A"/>
+      <stop offset="100%" stop-color="#18274F"/>
     </linearGradient>
-    <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C8A97E" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#C8A97E" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#E7D3B3" stop-opacity="0.9"/>
-      <stop offset="80%" stop-color="#C8A97E" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#C8A97E" stop-opacity="0"/>
+    <linearGradient id="brassCore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0B85A"/>
+      <stop offset="100%" stop-color="#D48C27"/>
     </linearGradient>
-    <radialGradient id="softStage" cx="50%" cy="42%" r="55%">
-      <stop offset="0%" stop-color="#29241E" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#0D0C0B" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="ghostBlock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
   </defs>
 
-  <!-- Grand Matte Obsidian Canvas -->
-  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#velvet)"/>
-  <rect x="0" y="0" width="1200" height="400" rx="18" fill="url(#softStage)"/>
+  <!-- Regal Indian Indigo Grand Stage -->
+  <rect x="0" y="0" width="1200" height="420" rx="20" fill="url(#indigoStage)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="19" fill="none" stroke="#283B6B" stroke-width="1.5"/>
 
-  <!-- Architectural Double Hairline Frame -->
-  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="#2D2A26" stroke-width="1.5"/>
-  <rect x="14" y="14" width="1172" height="372" rx="11" fill="none" stroke="#24211E" stroke-width="1"/>
-
-  <!-- Centered Grand-Opening Typography -->
-  <g text-anchor="middle">
-    <!-- Eyebrow -->
-    <text x="600" y="88" fill="#C8A97E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="4.5">SUBTOKEN  ·  RELEASE 01  ·  APACHE 2.0</text>
+  <!-- LEFT: GRAND TYPOGRAPHIC ENTRANCE -->
+  <g transform="translate(72, 0)">
+    <!-- Quiet Sentence-Case Brand Mark (Zero All-Caps, Zero Middle Dots) -->
+    <text x="2" y="88" fill="#E6A949" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="400">SubToken</text>
 
     <!-- Monumental Serif Wordmark -->
-    <text x="600" y="196" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="96" font-weight="700" letter-spacing="-1.5">SubParam</text>
+    <text x="0" y="198" fill="#F8F7F4" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="-2.5">SubParam</text>
 
-    <!-- Clean High-Contrast Subtitle -->
-    <text x="600" y="246" fill="#D6D3D1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" font-weight="400">BharatGen's 17B Param2 MoE, compressed to 9.00 GiB across 22 Indian languages</text>
+    <!-- Effortless, High-Contrast Plain-English Statement -->
+    <text x="4" y="254" fill="#E2E8F0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="27" font-weight="500">BharatGen Param2-17B in 9.00 GiB</text>
+    <text x="4" y="290" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="400">22 Indian languages, verified across 29,296 rows and live GPU meters.</text>
 
-    <!-- Tapered Architectural Gold Rule -->
-    <rect x="160" y="286" width="880" height="1.5" fill="url(#goldRule)"/>
+    <!-- Bold, Large-Scale Proof Row (Zero Tiny Monospace, Zero Middle Dots) -->
+    <g transform="translate(4, 356)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <text x="0" y="0" fill="#F8F7F4" font-size="22" font-weight="700">-72.3%</text>
+      <text x="88" y="0" fill="#94A3B8" font-size="19" font-weight="400">size</text>
 
-    <!-- Large, Effortlessly Readable Bottom Signature Line -->
-    <text x="600" y="336" fill="#FAF8F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="600" letter-spacing="0.4">
-      <tspan fill="#E7D3B3">9.00 GiB</tspan><tspan fill="#A8A29E"> (-72.3%)</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">-43.8%</tspan><tspan fill="#A8A29E"> Indic KLD</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">118.8 tok/s</tspan><tspan fill="#A8A29E"> @ 47.9 W</tspan><tspan fill="#57534E">   ·   </tspan><tspan fill="#E7D3B3">29,296</tspan><tspan fill="#A8A29E"> Evals</tspan>
-    </text>
+      <line x1="152" y1="-18" x2="152" y2="6" stroke="#33497D" stroke-width="1.5"/>
+
+      <text x="178" y="0" fill="#F8F7F4" font-size="22" font-weight="700">-43.8%</text>
+      <text x="268" y="0" fill="#94A3B8" font-size="19" font-weight="400">Indic drift</text>
+
+      <line x1="382" y1="-18" x2="382" y2="6" stroke="#33497D" stroke-width="1.5"/>
+
+      <text x="408" y="0" fill="#F8F7F4" font-size="22" font-weight="700">118.8 tok/s</text>
+      <text x="546" y="0" fill="#94A3B8" font-size="19" font-weight="400">at 47.9 W</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: THE ONE BOLD VISUAL CENTERPIECE (PROPORTIONAL COMPRESSION MONOLITH: 32.45 GiB -> 9.00 GiB) -->
+  <g transform="translate(838, 62)">
+    <!-- Original 32.45 GiB Monolith Outline (296px tall = 100%) -->
+    <rect x="0" y="0" width="286" height="296" rx="14" fill="url(#ghostBlock)" stroke="#475F96" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="22" y="38" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500">Original bf16</text>
+    <text x="264" y="38" text-anchor="end" fill="#CBD5E1" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">32.45 GiB</text>
+
+    <!-- Subtle Downward Compression Hairline Chevron -->
+    <path d="M 143 118 L 143 176 M 131 164 L 143 176 L 155 164" fill="none" stroke="#E6A949" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+
+    <!-- Compressed 9.00 GiB Solid Brass Core (27.7% of height = 82px, exact true-to-scale proportion!) -->
+    <rect x="12" y="202" width="262" height="82" rx="10" fill="url(#brassCore)"/>
+    <text x="30" y="250" fill="#0B132B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700">SubParam</text>
+    <text x="256" y="252" text-anchor="end" fill="#0B132B" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">9.00 GiB</text>
   </g>
 </svg>
