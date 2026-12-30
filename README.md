@@ -1,16 +1,22 @@
-# SubToken
+<div align="center">
+
+<img src="release/subparam_hero_banner.svg" alt="SubToken - SubParam Hero Banner" width="100%" />
+
+# SubToken - SubParam
 
 **Pushing Indian open-weight AI to the efficiency frontier: smaller, faster, and rigorously measured.**
 
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-SubToken%2FSubParam-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF)
+[![Release](https://img.shields.io/github/v/release/neerajs22is-ux/SubParam?style=flat-square&color=B45309&label=Release)](https://github.com/neerajs22is-ux/SubParam/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/neerajs22is-ux/SubParam/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/neerajs22is-ux/SubParam/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-2E7D32?style=flat-square)](LICENSE)
 [![Base Model](https://img.shields.io/badge/Base-BharatGen_Param2--17B--A2.4B-1E3A8A?style=flat-square)](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking)
-[![Size](https://img.shields.io/badge/SubParam--9G--dKL-9.00_GiB_(-72.3%25)-B45309?style=flat-square)](#downloads-2-builds-simple-choice)
-[![Evals](https://img.shields.io/badge/Evaluated-29%2C296_Rows-0F766E?style=flat-square)](results/)
-[![Languages](https://img.shields.io/badge/Indic_Languages-22-4338CA?style=flat-square)](#what-indian-scripts-actually-cost)
 [![Open in Colab](https://img.shields.io/badge/Colab-Reproduce_Gate_1-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/neerajs22is-ux/SubParam/blob/main/colab/SubToken_L4_Gate1_DKL.ipynb)
+[![GitHub Stars](https://img.shields.io/github/stars/neerajs22is-ux/SubParam?style=flat-square&color=44403C)](https://github.com/neerajs22is-ux/SubParam/stargazers)
 
-[Download SubParam](https://huggingface.co/<YOUR_HF_ORG>/SubParam-17B-A2.4B-GGUF) · [Model Card](release/MODEL_CARD.md) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Benchmarks](BENCHMARKS.md) · [Attribution Audit](release/ATTRIBUTION_AUDIT.md) · [Raw Logs](results/) · [Roadmap](PLAN.md) · [Contribute](CONTRIBUTING.md) · [BharatGen](https://bharatgen.com)
+[Download SubParam (HF)](https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF) · [Model Card](release/MODEL_CARD.md) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Benchmarks](BENCHMARKS.md) · [Attribution Audit](release/ATTRIBUTION_AUDIT.md) · [Raw Logs](results/) · [Roadmap](PLAN.md) · [Contribute](CONTRIBUTING.md) · [BharatGen](https://bharatgen.com)
+
+</div>
 
 SubToken is an open research initiative building reproducible compression, evaluation, and energy-benchmarking pipelines for sovereign Indian models. Every release ships with clean single-source lineage, full per-language scores, real GPU Watt/Joule telemetry, and raw JSON logs so every number can be checked directly.
 
@@ -46,6 +52,15 @@ llama-server -m SubParam-9G-dKL.gguf -ngl 99 -ctk q4_0 -ctv q4_0 -fa on -lm auto
 
 > [!TIP]
 > **6 GB laptop GPU?** Add `-ncmoe 12` and keep `-lm auto` (`48.3 tok/s` at `23.0 W` on RTX 4050; `-lm none` crashes `mmq.cu:311` on 6 GB VRAM). Copy-paste snippets for `huggingface_hub`, `llama-cpp-python`, and LM Studio live in [`release/MODEL_CARD.md`](release/MODEL_CARD.md). `S2_8.2gib` (`8.196 GiB`) is kept as a research/causal-control build only (no `tier_F` run), and `P1_conservative` (`9.18 GiB`, `65.00%` `IFEval` on `tier_P`) is documented in `results/`.
+
+### Will It Run on Your Hardware?
+
+| Hardware Tier | Recommended Build | Extra Flag | Status / Measured Speed |
+|---|---|---|---|
+| **6 GB Laptop GPU** *(RTX 4050 + 16 GB RAM)* | `SubParam-9G-dKL` (`9.00 GiB`) | `-ncmoe 12 -lm auto` | **Verified:** `48.3 tok/s` @ `23.0 W` |
+| **12 GB GPU** *(RTX 3060 / 4070)* | `SubParam-9G-dKL` (`9.00 GiB`) | `-ngl 99` *(full VRAM)* | Fits 100% in VRAM + `q4_0` KV cache |
+| **16-24 GB GPU** *(L4 / RTX 4080 / 3090 / 4090)* | `SubParam-9G-dKL` or `SubParam-Max` | `-ngl 99` *(full VRAM)* | **Verified (L4):** `118.8 tok/s` @ `47.91 W` |
+| **16 GB+ Apple Silicon** *(M1/M2/M3/M4)* | `SubParam-9G-dKL` (`9.00 GiB`) | Metal unified memory | Fits cleanly in unified RAM (`2.4B` active) |
 
 ---
 

@@ -37,7 +37,7 @@ Links in the first comment. What are you seeing quantizing Indic MoEs?
 
 ### First Comment Copy
 
-Downloads (2 clearly labeled builds), full technical tables (dual-domain KLD, long-context KV benchmarks, exact 25/25 IFEval, and Watts/Joules), and copy-paste run commands (Hugging Face, Apache 2.0): <HF_REPO_URL>
+Downloads (2 clearly labeled builds), full technical tables (dual-domain KLD, long-context KV benchmarks, exact 25/25 IFEval, and Watts/Joules), and copy-paste run commands (Hugging Face, Apache 2.0): https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF
 
 Code, Colab notebooks, Attribution Audit, and raw JSON logs (GitHub): https://github.com/neerajs22is-ux/SubParam
 

@@ -565,3 +565,11 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
   - Upgraded `README.md` with restrained `flat-square` Shields.io badges (CI, Apache 2.0, Base Model, Size, Evals, 22 Indic Languages, Open in Colab) and GitHub-native `> [!TIP]` / `> [!IMPORTANT]` callout boxes while keeping the locked `# SubToken` hero, `0` em-dashes, and `0` AI clichés.
   - Updated all GitHub links to `neerajs22is-ux/SubParam` across `release/MODEL_CARD_TEMPLATE.md` -> regenerated `release/MODEL_CARD.md`, `release/LAUNCH_POST_DRAFT.md`, and `colab/SubToken_HF_Upload_CPU.ipynb`.
   - Created GitHub Release **`v1.0.0`** with release notes and SHA-256 verification summary.
+
+
+## 2026-12-30 — Wired `SubToken` Hugging Face Links + Added Editorial Hero Banner SVG & Hardware Fit Matrix
+- **All placeholders cleared (`0` remaining):** Replaced `<YOUR_HF_ORG>` and `<HF_REPO_URL>` with **`SubToken`** / **`https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF`** across `README.md`, `release/MODEL_CARD_TEMPLATE.md` -> regenerated `release/MODEL_CARD.md`, `release/LAUNCH_POST_DRAFT.md`, `colab/SubToken_HF_Upload_CPU.ipynb`, and GitHub repo About homepage.
+- **Visual storefront upgrade:**
+  - Created `release/subparam_hero_banner.svg` (`1200x340` dark-obsidian/amber/teal editorial banner with 4 verified KPI cards and `blk.1..20` sensitivity bar strip; visually verified via headless Chrome `hero_banner.png`, zero overlaps).
+  - Updated `README.md` with centered `# SubToken - SubParam` hero block, Hugging Face + Release + Stars + CI + Colab Shields.io badges, and a 4-tier **Will It Run on Your Hardware?** compatibility matrix (`6 GB` / `12 GB` / `16-24 GB` / `16 GB+ Apple Silicon`).
+  - Updated `.github/workflows/ci.yml` to validate all 5 SVGs and updated `v1.0.0` GitHub Release notes with the live HF link.

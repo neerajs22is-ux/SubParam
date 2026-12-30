@@ -29,6 +29,8 @@ language:
   - or
 ---
 
+![SubToken - SubParam Hero Banner](subparam_hero_banner.svg)
+
 # SubParam-17B-A2.4B-GGUF
 
 [Downloads](#downloads-2-builds-simple-choice) · [Run in 60s](#run-it-in-60-seconds) · [GitHub Repo](https://github.com/neerajs22is-ux/SubParam) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Attribution Audit](ATTRIBUTION_AUDIT.md) · [Raw Logs](https://github.com/neerajs22is-ux/SubParam/tree/main/results) · [BharatGen](https://bharatgen.com)
@@ -62,7 +64,7 @@ Two clean builds, both with the fixed chat template already baked in. *(Internal
 from huggingface_hub import snapshot_download
 
 snapshot_download(
-    repo_id="<YOUR_HF_ORG>/SubParam-17B-A2.4B-GGUF",
+    repo_id="SubToken/SubParam-17B-A2.4B-GGUF",
     local_dir="SubParam-GGUF",
     allow_patterns=["SubParam-9G-dKL.gguf", "param2_chat_template.jinja"],
 )
