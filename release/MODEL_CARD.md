@@ -15,6 +15,7 @@ tags:
   - bharatgen
   - param2
   - subparam
+# 11 evaluated languages (base model supports 22 Indian languages)
 language:
   - en
   - hi
@@ -47,8 +48,8 @@ Two clean builds, both with the fixed chat template already baked in. *(Internal
 
 | Filename | Size | Best For | Key Stats | Tradeoff |
 |---|---:|---|---|---|
-| **`SubParam-9G-dKL.gguf`** *(Default · log: `S1_9.0gib`)* | **`9.00 GiB`** (`-72.3%`) | Everyday Indic chat, Hindi/Hinglish/Tamil math, strict instructions, 6 GB laptops (`48.3 tok/s`) & 12-24 GB GPUs (`118.83 tok/s` at `47.91 W`) | **`0.04557`** 8K KLD (`-43.8%` vs 4-bit), **`0.00977`** median 16K KLD, **`89.71%` (8K) / `92.33%` (16K)** top-p, EN 8K **`0.02609` (`OK`, `94.61%` top-p, `p99 0.290`)**, full `9,788`-item `tier_F`: `59.7%` Indic GSM8K, `39.2%` Romanized GSM8K, `60.67%` `IFEval`, `50.0%` `pass^3`, `0.991x` think ratio. SHA-256: `6af257fee7ffcd976b67f29ce157dd4af4dcb69bc6d1acb8fc1e7c5beee38551` | `45.8%` `arc_challenge_indic` (`tier_F`, below our `48.0%` gate); `tier_P` `Layer A` `48.91%` vs `50.76%` |
-| **`SubParam-Max-9.8G.gguf`** *(Max Science/MCQ · log: `Q4_K_M_clean`)* | **`9.82 GiB`** (`-69.7%`) | 12-16 GB+ GPUs where Indian science MCQ (`50.7%` `arc`), knowledge QA, and max `tier_P` accuracy matter most | **`65.30%`** Pooled Indic, **`50.7%`** `arc_challenge_indic`, **`59.0%`** `gsm8k_indic`, **`50.76%`** `Layer A` (`tier_P`, `+53` paired items over `SubParam-9G-dKL`) | `+0.82 GiB` larger, `0.08113` 8K KLD (`KL_CLIFF`), **`86.69%` (8K)** top-p, not yet run on full `tier_F` |
+| **`SubParam-9G-dKL.gguf`** *(Default · log: `S1_9.0gib`)* | **`9.00 GiB`** (`-72.3%`) | Everyday Indic chat, Hindi/Hinglish/Tamil math, strict instructions, 6 GB laptops (`48.3 tok/s`) & 12-24 GB GPUs (`118.83 tok/s` at `47.91 W`) | **`0.04557`** 8K KLD (`-43.8%` vs 4-bit), **`0.03291` mean / `0.00977` median** 16K KLD, **`89.71%` (8K) / `92.33%` (16K)** top-p, EN 8K **`0.02609` (`OK`, `94.61%` top-p, `p99 0.290`)**, full `9,788`-item `tier_F`: `59.7%` Indic GSM8K, `39.2%` Romanized GSM8K, `60.67%` `IFEval`, `50.0%` `pass^3`, `0.991x` think ratio. SHA-256: `6af257fee7ffcd976b67f29ce157dd4af4dcb69bc6d1acb8fc1e7c5beee38551` | `45.8%` `arc_challenge_indic` (`tier_F`, below our `48.0%` gate); `tier_P` `Layer A` `48.91%` vs `50.76%` |
+| **`SubParam-Max-9.8G.gguf`** *(Max Science/MCQ · log: `Q4_K_M_clean`)* | **`9.82 GiB`** (`-69.7%`) | 12-16 GB+ GPUs where Indian science MCQ (`50.7%` `arc`), knowledge QA, and max `tier_P` accuracy matter most | **`65.30%`** Pooled Indic, **`50.7%`** `arc_challenge_indic`, **`59.0%`** `gsm8k_indic`, **`50.76%`** `Layer A` (`tier_P`, `+53` paired items over `SubParam-9G-dKL`) | `+0.82 GiB` larger, `0.08113` 8K KLD (just over our `0.08` `KL_CLIFF` warning band: `OK <= 0.03`, `WATCH <= 0.08`, `KL_CLIFF > 0.08`), **`86.69%` (8K)** top-p, not yet run on full `tier_F` |
 | `param2_chat_template.jinja` | `2.7 KB` | Older tools or manual overrides | Standalone copy (**already embedded** inside both GGUFs) | N/A |
 
 *Other ablation builds: `S2_8.2gib` (`8.196 GiB`) is kept as a research/causal-control build only (KLD, long-context KV curve, and L4 Watts; no `tier_F` run). `P1_conservative` (`9.18 GiB`, `65.00%` `IFEval` strict, `50.94%` `Layer A`, `90.29%` 8K top-p on `tier_P`) is documented in the tables below.*
@@ -114,7 +115,7 @@ print(out["choices"][0]["message"]["content"])
 |---|---|---|---|
 | **Size & Hardware Fit** | `32.45 GiB` `bf16` GGUF (`~34.3 GB` safetensors); serves at TP1 on 1x 48 GB L40S or 80 GB H100 | `9.82 GiB` (`-69.7%`), 12-16 GB GPU or 6 GB w/ offload | **`9.00 GiB` (`-72.3%`)** & **`9.82 GiB` (`-69.7%`)**; verified on 24 GB L4 & 6 GB RTX 4050 |
 | **Quantization Verification** | Ground-truth reference (upstream benchmarks + BhashaBench / ParamBench) | 4 smoke prompts, 0 benchmark scores, 0 KLD | **`29,296` logged rows** across 14 tasks (10 Indic scripts + EN) + exact 25/25 `IFEval` |
-| **8K Mean KLD vs. `bf16`** | `0.000` (ref, `PPL=7.840` @ 8K) | Unreported *(`SubParam-Max`: `0.08113`)* | **`SubParam-9G-dKL`: `0.04557` (`-43.8%`, `WATCH`)** · 16K **`0.03291`** · EN 8K **`0.02609` (`OK`)** |
+| **8K Mean KLD vs. `bf16`** | `0.000` (ref, `PPL=7.840` @ 8K) | Unreported *(`SubParam-Max`: `0.08113`)* | **`SubParam-9G-dKL`: `0.04557` (`-43.8%`, `WATCH`)** · 16K **`0.03291` mean / `0.00977` median** · EN 8K **`0.02609` (`OK`)** |
 | **KV Cache & Speed** | `~42 KB/tok` (`~1.3-1.4 GB` @ 32k `f16`) | `f16` default, unbenchmarked | **`q4_0` KV (`~330 MB` @ 32k):** `118.83 tok/s` L4 · `S2` `120.9->97.0` (`4K->16K`) · **`48.32 tok/s` RTX 4050** |
 | **Power & Cost** | L40S / H100 / A100 *(spec; unmeasured)* | Unmeasured | **L4 `SubParam-9G-dKL`: `47.91 W` avg (`72 W` TDP)** · **RTX 4050: `23.0-35.6 W` (`OEM TGP varies`) · `₹0.00606/correct` overall** |
 | **Chat Template** | Documents `enable_thinking=False` (`4/300` leak) | Community template leaked `<think>` when off | **Fixed & embedded in GGUF** (Tamil: `"<சந்தி>"` -> **`"சென்னை."`, `2.7x` faster**) |
