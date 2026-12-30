@@ -547,3 +547,10 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
   - Public read-only API collection (`hn.algolia.com`, `dev.to/api`, `huggingface.co/api`, `api.github.com`): **377 real verified records** (`117` Hacker News, `122` Dev.to, `103` Hugging Face, `35` GitHub). Reddit direct JSON returned HTTP 403 and was **not** bypassed; subreddit discovery used web search.
   - Observed gaps: existing `Param2` GGUFs (`militresearch` 934 dl, `arunmcops` 589 dl, `brevitech` 404 dl) have `0` likes combined; `bharatgenai/Patram1.5-7B` already has `16,967` dl / `73` likes; HN has `0` BharatGen/Sarvam GGUF hits across 117 stories.
   - Observed HN winning patterns: titles with concrete digits earn `83.0` vs `43.8` mean pts (`+89.5%`); `46–65` char titles earn `90.6` vs `38.7` mean pts (`2.34×`).
+
+
+## 2026-12-30 — Published `SubToken` to GitHub + Built Free CPU Hugging Face Uploader
+- **Live GitHub Repo:** `https://github.com/neerajs22is-ux/SubToken` (initial root commit `237dfdc`, `241` files, `SECRET_SCAN_CLEAN`, largest tracked file `12.69 MB`, all `.gguf` / `.logits` / `.pt` / `_cache_*.jsonl` / secrets excluded via `.gitignore`).
+- **Links updated:** Replaced `<YOUR_GH>` and `<GITHUB_REPO_URL>` with `neerajs22is-ux` / `https://github.com/neerajs22is-ux/SubToken` in `release/MODEL_CARD_TEMPLATE.md` (regenerated `release/MODEL_CARD.md`) and `release/LAUNCH_POST_DRAFT.md`.
+- **Hugging Face uploader created:** `colab/SubToken_HF_Upload_CPU.ipynb` (1-cell **FREE CPU** notebook, `0` Colab compute units) clones `neerajs22is-ux/SubToken`, stamps the live HF namespace into `MODEL_CARD.md` → `README.md`, and uploads both winning GGUFs (`SubParam-9G-dKL.gguf` + `SubParam-Max-9.8G.gguf`) plus all 4 SVGs, `param2_chat_template.jinja`, `LICENSE`, `NOTICE`, and `ATTRIBUTION_AUDIT.md` straight from Google Drive.
+- **Checks (verbatim):** `generate_release_report.py` OK; `python -m unittest discover -s c:\SubToken\scripts\tests -v` → `Ran 14 tests in 1.293s — OK`; `SECRET_SCAN_CLEAN`; `gh repo create SubToken --public --source=. --remote=origin --push` → `branch 'main' set up to track 'origin/main'`.

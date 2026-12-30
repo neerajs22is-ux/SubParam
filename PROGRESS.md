@@ -1,7 +1,7 @@
 # Progress
 
 **Updated:** 2026-12-30
-**Phase:** **v1 (`SubParam`: `SubParam-9G-dKL` + `SubParam-Max`) CLOSED, VISUAL-FIRST & UPSTREAM-FAIRNESS AUDITED** — ready to swap `<YOUR_GH>`/`<YOUR_HF_ORG>` and push. **Moving directly to v2: `SubPatram-1.5-7B` (`bharatgenai/Patram1.5-7B`).**
+**Phase:** **v1 (`SubParam`: `SubParam-9G-dKL` + `SubParam-Max`) LIVE ON GITHUB (`https://github.com/neerajs22is-ux/SubToken`)** — ready to run the 1-cell FREE CPU Colab uploader (`colab/SubToken_HF_Upload_CPU.ipynb`) for Hugging Face and swap `<YOUR_HF_ORG>` once live. **Moving next to v2: `SubPatram-1.5-7B` (`bharatgenai/Patram1.5-7B`).**
 **Health:** Upstream Integrity Gate live (`AGENTS.md`, `scripts/audit_upstream_ground_truth.py`, `results/upstream_ground_truth.json`, `release/ATTRIBUTION_AUDIT.md`); 4 unified warm-editorial SVGs (`param2_layer_heatmap.svg`, `indic_token_tax.svg`, `frontier_size_vs_kld.svg`, `energy_per_correct.svg`) visually verified via headless Chrome (zero overlaps); `ruff: PASS`, `14/14 unittest: PASS`, `AUDIT_BAD_HITS: 0`. `0 active Colab sessions`, `0/hr`, **`~346+` Colab units left** for **`Patram1.5-7B`**.
 - **Launch research & 377-item empirical corpus (2026-12-30):** Saved `docs/research/2026-12-30-launch-channels-and-corpus.md` (`117` HN, `122` Dev.to, `103` HF, `35` GitHub real records + tiered matrix of 25+ subreddits, 7 Discords, newsletters & aggregators). Key signal: existing `Param2` GGUFs have `0` likes combined; `Patram1.5-7B` already has `16,967` dl / `73` likes.
 - **Compression-method repo audit (2026-12-29):** The current plan already covers mixed-precision weights, expert-routing analysis, reasoning-token controls, and KV cache quantization; KVBits is explicitly skipped because the cache is small against the weights. NanoQuant and BitNet do not directly support conversion of this `bailingmoe2` checkpoint; TurboQuant is KV-only and not in the documented mainline llama.cpp cache types. P4 is 80.9% smaller but fails the KLD gate (`0.19367`); P1/P2 still show material task-specific losses. Recommendation: finish Gate 0/1 before adding new compression runtimes. Detailed audit: `docs/archive/2026-12-29-param2-compression-method-audit.md`.
@@ -60,7 +60,7 @@
 - `triviaqa_en` truncated at 48 tokens because of `# Understanding the request` prose; re-score on L4 only if needed for apples-to-apples comparisons.
 
 ## Next
-1. **Publish v1 (`SubToken-Param2`):** Replace `<YOUR_GH>` and `<YOUR_HF_ORG>` in `README.md`, `release/MODEL_CARD_TEMPLATE.md` (then re-run `python scripts/generate_release_report.py`), and `release/LAUNCH_POST_DRAFT.md`, then upload winning 2 GGUFs (`S1_9.0gib` + `Q4_K_M_clean`) + `param2_chat_template.jinja` + `LICENSE` + `NOTICE` + SVGs.
+1. **Publish v1 GGUFs to Hugging Face (`SubParam-17B-A2.4B-GGUF`):** Run `colab/SubToken_HF_Upload_CPU.ipynb` on a **FREE CPU** Colab runtime (`0` GPU units) to push `SubParam-9G-dKL.gguf` + `SubParam-Max-9.8G.gguf` + Model Card + SVGs straight from Google Drive to HF, then swap `<YOUR_HF_ORG>` / `<HF_REPO_URL>` in `README.md`, `release/MODEL_CARD_TEMPLATE.md` → `release/MODEL_CARD.md`, and `release/LAUNCH_POST_DRAFT.md` and push the final link commit.
 2. **Launch v2 (`SubToken-Patram1.5-7B`):** Start `bharatgenai/Patram1.5-7B` (OCR 3.0 + SigLIP2 + Olmo-3-7B, Path A + Path B approved in `PLAN.md`) using saved `~346+` Colab units.
 
 ## Runnable Commands
