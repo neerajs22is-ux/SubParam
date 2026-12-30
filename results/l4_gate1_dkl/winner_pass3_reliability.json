@@ -1,0 +1,13 @@
+{
+  "model": "S1_9.0gib",
+  "n": 20,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "temperature": 0.6,
+  "pass_at_1_pct": 70.0,
+  "pass_pow_3_pct": 50.0,
+  "all_3_correct": 10
+}

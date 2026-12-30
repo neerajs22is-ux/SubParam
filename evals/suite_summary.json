@@ -1,0 +1,194 @@
+{
+  "generated_at_utc": "2026-12-29T03:44:21.412325+00:00",
+  "seed": 42,
+  "tiers": {
+    "F": {
+      "file": "tier_F.jsonl",
+      "count": 9788,
+      "sha256": "5a417b44d1dcbcffadb19e40a5bd58d5863b4bc7891acbb1f37c3815070b4aa9"
+    },
+    "P": {
+      "file": "tier_P.jsonl",
+      "count": 3140,
+      "sha256": "b3582a753af825e5ac0cd49140c57e19ff87aee54ae6701f280a2ffb8e867720"
+    },
+    "L": {
+      "file": "tier_L.jsonl",
+      "count": 1040,
+      "sha256": "f8d8f7441557830eeb3ec0dc84e1afbe9d50b3c87e92fcbb676686631f3cf890"
+    }
+  },
+  "tasks": {
+    "arc_challenge_indic": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "bn": 100,
+        "gu": 100,
+        "hi": 100,
+        "kn": 100,
+        "ml": 100,
+        "mr": 100,
+        "or": 100,
+        "pa": 100,
+        "ta": 100,
+        "te": 100
+      }
+    },
+    "triviaqa_indic_mcq": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "bn": 100,
+        "gu": 100,
+        "hi": 100,
+        "kn": 100,
+        "ml": 100,
+        "mr": 100,
+        "or": 100,
+        "pa": 100,
+        "ta": 100,
+        "te": 100
+      }
+    },
+    "indic_boolq": {
+      "status": "ok",
+      "note": "all_10_langs_found",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "bn": 100,
+        "gu": 100,
+        "hi": 100,
+        "kn": 100,
+        "ml": 100,
+        "mr": 100,
+        "or": 100,
+        "pa": 100,
+        "ta": 100,
+        "te": 100
+      }
+    },
+    "sanskriti": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "en": 1000
+      }
+    },
+    "mmlu_hi": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "hi": 1000
+      }
+    },
+    "hellaswag_hi": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "hi": 1000
+      }
+    },
+    "winogrande": {
+      "status": "ok",
+      "note": "ok",
+      "F": 1000,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "en": 1000
+      }
+    },
+    "truthfulqa_mc1": {
+      "status": "ok",
+      "note": "ok",
+      "F": 817,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "en": 817
+      }
+    },
+    "logiqa": {
+      "status": "ok",
+      "note": "ok",
+      "F": 651,
+      "P": 300,
+      "L": 100,
+      "langs_F": {
+        "en": 651
+      }
+    },
+    "triviaqa_en": {
+      "status": "ok",
+      "note": "ok",
+      "F": 300,
+      "P": 100,
+      "L": 30,
+      "langs_F": {
+        "en": 300
+      }
+    },
+    "ifeval": {
+      "status": "ok",
+      "note": "ok",
+      "F": 300,
+      "P": 100,
+      "L": 30,
+      "langs_F": {
+        "en": 300
+      }
+    },
+    "when2call": {
+      "status": "ok",
+      "note": "ok",
+      "F": 300,
+      "P": 100,
+      "L": 30,
+      "langs_F": {
+        "en": 300
+      }
+    },
+    "gsm8k_indic": {
+      "status": "ok",
+      "note": "ok",
+      "F": 420,
+      "P": 140,
+      "L": 50,
+      "langs_F": {
+        "bn": 30,
+        "bn_roman": 30,
+        "gu": 30,
+        "hi": 30,
+        "hi_roman": 30,
+        "kn": 30,
+        "kn_roman": 30,
+        "ml": 30,
+        "mr": 30,
+        "or": 30,
+        "pa": 30,
+        "ta": 30,
+        "ta_roman": 30,
+        "te": 30
+      }
+    }
+  },
+  "not_yet_built": []
+}

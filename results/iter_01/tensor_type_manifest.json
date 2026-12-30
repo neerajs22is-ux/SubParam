@@ -1,0 +1,248 @@
+{
+  "anchor_pin_type": "Q6_K",
+  "anchored_tensor_count": 107,
+  "bucket_counts": {
+    "DENSE_GUARD": 4,
+    "MODERATE": 10,
+    "SPARSE_COLD": 6
+  },
+  "cold_threshold_indic_weight_share": 0.005,
+  "hard_pruning_enabled": false,
+  "layers": [
+    {
+      "bucket": "DENSE_GUARD",
+      "cold_indic_experts": 0,
+      "edge_guarded": true,
+      "gguf_blk": 1,
+      "router_layer_idx": 0
+    },
+    {
+      "bucket": "DENSE_GUARD",
+      "cold_indic_experts": 3,
+      "edge_guarded": false,
+      "gguf_blk": 2,
+      "router_layer_idx": 1
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 5,
+      "edge_guarded": false,
+      "gguf_blk": 3,
+      "router_layer_idx": 2
+    },
+    {
+      "bucket": "DENSE_GUARD",
+      "cold_indic_experts": 3,
+      "edge_guarded": false,
+      "gguf_blk": 4,
+      "router_layer_idx": 3
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 6,
+      "edge_guarded": false,
+      "gguf_blk": 5,
+      "router_layer_idx": 4
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 5,
+      "edge_guarded": false,
+      "gguf_blk": 6,
+      "router_layer_idx": 5
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 10,
+      "edge_guarded": false,
+      "gguf_blk": 7,
+      "router_layer_idx": 6
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 9,
+      "edge_guarded": false,
+      "gguf_blk": 8,
+      "router_layer_idx": 7
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 13,
+      "edge_guarded": false,
+      "gguf_blk": 9,
+      "router_layer_idx": 8
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 14,
+      "edge_guarded": false,
+      "gguf_blk": 10,
+      "router_layer_idx": 9
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 17,
+      "edge_guarded": false,
+      "gguf_blk": 11,
+      "router_layer_idx": 10
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 14,
+      "edge_guarded": false,
+      "gguf_blk": 12,
+      "router_layer_idx": 11
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 11,
+      "edge_guarded": false,
+      "gguf_blk": 13,
+      "router_layer_idx": 12
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 12,
+      "edge_guarded": false,
+      "gguf_blk": 14,
+      "router_layer_idx": 13
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 8,
+      "edge_guarded": false,
+      "gguf_blk": 15,
+      "router_layer_idx": 14
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 12,
+      "edge_guarded": false,
+      "gguf_blk": 16,
+      "router_layer_idx": 15
+    },
+    {
+      "bucket": "MODERATE",
+      "cold_indic_experts": 9,
+      "edge_guarded": false,
+      "gguf_blk": 17,
+      "router_layer_idx": 16
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 18,
+      "edge_guarded": false,
+      "gguf_blk": 18,
+      "router_layer_idx": 17
+    },
+    {
+      "bucket": "SPARSE_COLD",
+      "cold_indic_experts": 14,
+      "edge_guarded": false,
+      "gguf_blk": 19,
+      "router_layer_idx": 18
+    },
+    {
+      "bucket": "DENSE_GUARD",
+      "cold_indic_experts": 19,
+      "edge_guarded": true,
+      "gguf_blk": 20,
+      "router_layer_idx": 19
+    }
+  ],
+  "profiles": {
+    "P1": {
+      "anchor_rule_count": 107,
+      "bucket_types": {
+        "DENSE_GUARD": {
+          "down": "Q5_K",
+          "gate_up": "Q4_K"
+        },
+        "MODERATE": {
+          "down": "Q4_K",
+          "gate_up": "Q4_K"
+        },
+        "SPARSE_COLD": {
+          "down": "Q4_K",
+          "gate_up": "Q3_K"
+        }
+      },
+      "label": "conservative",
+      "recipe_file": "tensor_types_P1.txt",
+      "recipe_sha256": "8e74de065a97b5153bc9cf3b91e82359e5256763f08dd074ff1c3ae01bb68200",
+      "routed_rule_count": 60,
+      "rule_count": 167
+    },
+    "P2": {
+      "anchor_rule_count": 107,
+      "bucket_types": {
+        "DENSE_GUARD": {
+          "down": "Q4_K",
+          "gate_up": "Q4_K"
+        },
+        "MODERATE": {
+          "down": "Q4_K",
+          "gate_up": "Q3_K"
+        },
+        "SPARSE_COLD": {
+          "down": "Q3_K",
+          "gate_up": "IQ3_S"
+        }
+      },
+      "label": "balanced",
+      "recipe_file": "tensor_types_P2.txt",
+      "recipe_sha256": "594937677d8f93d6e2e95f2bff88f63660124e307ba75b22de4fb2c2f0ac9352",
+      "routed_rule_count": 60,
+      "rule_count": 167
+    },
+    "P3": {
+      "anchor_rule_count": 107,
+      "bucket_types": {
+        "DENSE_GUARD": {
+          "down": "Q4_K",
+          "gate_up": "Q3_K"
+        },
+        "MODERATE": {
+          "down": "Q3_K",
+          "gate_up": "IQ3_S"
+        },
+        "SPARSE_COLD": {
+          "down": "IQ3_XXS",
+          "gate_up": "IQ2_S"
+        }
+      },
+      "label": "aggressive_8gb",
+      "recipe_file": "tensor_types_P3.txt",
+      "recipe_sha256": "977a3ec3b4ea38060d576006a5473b72581e29fb5f304312bcd3123f6bc87857",
+      "routed_rule_count": 60,
+      "rule_count": 167
+    },
+    "P4": {
+      "anchor_rule_count": 107,
+      "bucket_types": {
+        "DENSE_GUARD": {
+          "down": "Q3_K",
+          "gate_up": "IQ3_S"
+        },
+        "MODERATE": {
+          "down": "IQ3_XXS",
+          "gate_up": "IQ2_S"
+        },
+        "SPARSE_COLD": {
+          "down": "IQ2_S",
+          "gate_up": "IQ2_XS"
+        }
+      },
+      "label": "ultra_edge",
+      "recipe_file": "tensor_types_P4.txt",
+      "recipe_sha256": "6b1760b6734fd183acd9fbf50dcb83506bbc95ba07bf2f6141d9fc05b516aa6b",
+      "routed_rule_count": 60,
+      "rule_count": 167
+    }
+  },
+  "regex_matching_mode": "anchored_exact_per_tensor",
+  "routed_expert_tensor_count": 60,
+  "schema_version": "iter_01.tensor_type_manifest.v1",
+  "source_router_stats_file": "router_stats.json",
+  "source_router_stats_sha256": "b6993584a0e8d4f5923f8b27f924ee44e7475277eb7790a3327e027c8f0a5129"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Q4_K_M_clean",
+    "gib": 9.82,
+    "rc": 0,
+    "mean_kld": 0.081131,
+    "max_kld": 1.934698,
+    "ppl_q": 8.020197,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 86.691,
+    "status": "KL_CLIFF",
+    "sha256": "5f39916a6e73e6027d0e1a8bcf8a746f23e2211443a4504da3d1c7b1ba237ea3",
+    "drive_path": "/content/drive/MyDrive/SubToken/l4_quant_factory/quants/SubToken-Param2-Q4_K_M_clean.gguf"
+  },
+  {
+    "name": "Q3_K_M_en_im",
+    "gib": 7.799,
+    "rc": 0,
+    "mean_kld": 0.207302,
+    "max_kld": 10.660845,
+    "ppl_q": 8.158438,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 80.637,
+    "status": "KL_CLIFF",
+    "sha256": "0788f2b80baa135ce95df1f241acbb69abe4b5b4141d08f3bb6783efe23e475b",
+    "drive_path": null
+  },
+  {
+    "name": "Q3_K_M_indic_im",
+    "gib": 7.799,
+    "rc": 0,
+    "mean_kld": 0.199252,
+    "max_kld": 9.639818,
+    "ppl_q": 8.233974,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 80.441,
+    "status": "KL_CLIFF",
+    "sha256": "c18a9f567620a503bd34dde68fa79b1b407c96f30cc24385ebb0f38f5beecf30",
+    "drive_path": null
+  },
+  {
+    "name": "P1_conservative",
+    "gib": 9.178,
+    "rc": 0,
+    "mean_kld": 0.046948,
+    "max_kld": 2.011767,
+    "ppl_q": 7.936305,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 90.294,
+    "status": "WATCH",
+    "sha256": "dbe648ebd0a1f1960c8b213c880616474102b0155813728b5b23e775f1e515ab",
+    "drive_path": "/content/drive/MyDrive/SubToken/l4_quant_factory/quants/SubToken-Param2-P1_conservative.gguf"
+  },
+  {
+    "name": "P2_balanced",
+    "gib": 8.19,
+    "rc": 0,
+    "mean_kld": 0.074064,
+    "max_kld": 2.980344,
+    "ppl_q": 8.157147,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 87.426,
+    "status": "WATCH",
+    "sha256": "5cb0588e86dcd02b0c3a1a51027dbb5f90c1da9df6f582532809548b2b534d7a",
+    "drive_path": "/content/drive/MyDrive/SubToken/l4_quant_factory/quants/SubToken-Param2-P2_balanced.gguf"
+  },
+  {
+    "name": "P3_aggressive_8gb",
+    "gib": 7.194,
+    "rc": 0,
+    "mean_kld": 0.121494,
+    "max_kld": 4.15204,
+    "ppl_q": 8.290506,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 84.24,
+    "status": "KL_CLIFF",
+    "sha256": "ac11d4cd53b325491538dbb0c1c4d5cc0b7b9b6b42a649858880115a8d090a5a",
+    "drive_path": null
+  },
+  {
+    "name": "P4_ultra_edge",
+    "gib": 6.21,
+    "rc": 0,
+    "mean_kld": 0.193672,
+    "max_kld": 5.341702,
+    "ppl_q": 8.512088,
+    "ppl_base": 7.840007,
+    "same_top_p_pct": 81.765,
+    "status": "KL_CLIFF",
+    "sha256": "b586776c810eeeece2ea34a4489eb2b276d5c1c7d1d347a24b3204a6cdab3e0a",
+    "drive_path": null
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "S1_9.0gib": [
+    {
+      "chunks": 8,
+      "tokens": "4K",
+      "mean_kld": 0.02792,
+      "same_top_p": 91.618
+    },
+    {
+      "chunks": 16,
+      "tokens": "8K",
+      "mean_kld": 0.04557,
+      "same_top_p": 89.706
+    },
+    {
+      "chunks": 32,
+      "tokens": "16K",
+      "mean_kld": 0.03291,
+      "same_top_p": 92.328
+    }
+  ],
+  "S2_8.2gib": [
+    {
+      "chunks": 8,
+      "tokens": "4K",
+      "mean_kld": 0.04766,
+      "same_top_p": 90.049
+    },
+    {
+      "chunks": 16,
+      "tokens": "8K",
+      "mean_kld": 0.07559,
+      "same_top_p": 87.647
+    },
+    {
+      "chunks": 32,
+      "tokens": "16K",
+      "mean_kld": 0.05626,
+      "same_top_p": 90.76
+    }
+  ],
+  "S2_est_8.2gib": [
+    {
+      "chunks": 8,
+      "tokens": "4K",
+      "mean_kld": 0.04618,
+      "same_top_p": 89.461
+    },
+    {
+      "chunks": 16,
+      "tokens": "8K",
+      "mean_kld": 0.08039,
+      "same_top_p": 86.667
+    },
+    {
+      "chunks": 32,
+      "tokens": "16K",
+      "mean_kld": 0.05787,
+      "same_top_p": 90.245
+    }
+  ]
+}

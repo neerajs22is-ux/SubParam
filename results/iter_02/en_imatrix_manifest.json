@@ -1,0 +1,10 @@
+{
+  "corpus_file": "en_imatrix_corpus.txt",
+  "corpus_sha256": "07c4a9447d81800ce459be494da3b514dcffdaa455b1a7097691a2a83c31551b",
+  "matched_indic_blocks": 580,
+  "schema_version": "iter_02.en_imatrix_manifest.v1",
+  "seed": 42,
+  "total_blocks": 580,
+  "total_bytes": 490434,
+  "total_words": 69908
+}

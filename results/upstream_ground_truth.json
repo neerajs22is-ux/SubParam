@@ -1,0 +1,88 @@
+{
+  "generated_at_utc": "2026-12-30T07:59:40.935295+00:00",
+  "token_supplied": false,
+  "repos": {
+    "bharatgenai/Param2-17B-A2.4B-Thinking": {
+      "repo_id": "bharatgenai/Param2-17B-A2.4B-Thinking",
+      "commit_sha": "a49618234cc317129db8c77778973d3b2bb0d6d1",
+      "last_modified": "2026-11-26T03:02:28.000Z",
+      "gated": "auto",
+      "license": "apache-2.0",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "param2moe",
+        "text-generation",
+        "mixture-of-experts",
+        "multilingual",
+        "indian-languages",
+        "conversational",
+        "custom_code",
+        "hi",
+        "en",
+        "as",
+        "bn",
+        "brx",
+        "doi",
+        "gu",
+        "kn",
+        "ks",
+        "mai",
+        "ml",
+        "mni",
+        "mr",
+        "ne",
+        "or",
+        "pa",
+        "sa",
+        "sat",
+        "sd",
+        "ta",
+        "te",
+        "ur",
+        "license:apache-2.0",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "raw_tokenizer_audit": {
+        "status": "uninspected_gated_or_no_token",
+        "token_8016_source": "converter_gguf_or_unverified",
+        "special_eog_ids_source": "converter_gguf_or_unverified",
+        "http_status": 401
+      }
+    },
+    "bharatgenai/Patram1.5-7B": {
+      "repo_id": "bharatgenai/Patram1.5-7B",
+      "commit_sha": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+      "last_modified": "2026-11-26T06:17:44.000Z",
+      "gated": "auto",
+      "license": "apache-2.0",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "patram15",
+        "image-text-to-text",
+        "patram",
+        "visual-document-understanding",
+        "visual-question-answering",
+        "indian-documents",
+        "key-value-extraction",
+        "multi-turn-chat",
+        "chain-of-thought-reasoning",
+        "ocr",
+        "table-understanding",
+        "chart-understanding",
+        "custom_code",
+        "conversational",
+        "en",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "raw_tokenizer_audit": {
+        "status": "uninspected_gated_or_no_token",
+        "token_8016_source": "converter_gguf_or_unverified",
+        "special_eog_ids_source": "converter_gguf_or_unverified"
+      }
+    }
+  }
+}

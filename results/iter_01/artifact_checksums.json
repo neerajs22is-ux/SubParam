@@ -1,0 +1,15 @@
+{
+  "en_imatrix_corpus.txt": "f8c7d9d12692a4e6a8eded48402d915bf4dbf46eb0638bf076b92b6f6f572bc0",
+  "ifeval_strict.json": "b212342c9a13cfe1cefa590ee8b43c1210754ae1e930b833664daf91b66502c3",
+  "ifeval_strict.md": "f415f9d8b8c20fa1f7a9b77f798e4a3809691f036a094abbd48f980f30feb97a",
+  "imatrix_manifest.json": "3a8501d4b688ca2e657ec0d2f4d57ebdef671f042a18f1a735c2b057ddefc1e6",
+  "indic_imatrix_corpus.txt": "510b511675305c9eb72688a5707873bc6c2305da96b3cb488d27086d8b9f8c41",
+  "router_pareto.json": "666687417069cce140cfc9b34c71676a39bdeba0f1258ae726ca6afcd7dbb44f",
+  "router_pareto.md": "9260ba9821f02c1dc0d8f6f3086a95784f02c3e8f26faa9c666f10c3ea9f9c39",
+  "tensor_type_manifest.json": "3c0e16df78e8ae66c0206602e2db8cbc61d7b71db9f80e00e66f8cf41e784f9d",
+  "tensor_type_summary.md": "13927ed8928b4ff53d85a7b717b2ea6fdcfa4b02d2ae4eea2454537a05433b0b",
+  "tensor_types_P1.txt": "8e74de065a97b5153bc9cf3b91e82359e5256763f08dd074ff1c3ae01bb68200",
+  "tensor_types_P2.txt": "594937677d8f93d6e2e95f2bff88f63660124e307ba75b22de4fb2c2f0ac9352",
+  "tensor_types_P3.txt": "977a3ec3b4ea38060d576006a5473b72581e29fb5f304312bcd3123f6bc87857",
+  "tensor_types_P4.txt": "6b1760b6734fd183acd9fbf50dcb83506bbc95ba07bf2f6141d9fc05b516aa6b"
+}

@@ -1,0 +1,25 @@
+SubToken — Open-source efficiency stack for Indic MoE models
+Copyright 2026 SubToken contributors
+
+This repository and its derived GGUF model artifacts include weights and
+configuration derived from:
+
+  bharatgenai/Param2-17B-A2.4B-Thinking
+  Upstream author: BharatGen (https://bharatgen.com / https://huggingface.co/bharatgenai)
+  Upstream license: Apache License 2.0
+
+Changes made in SubToken derivatives:
+  - Fixed chat template (added `enable_thinking: false` branch injecting `<think>\n</think>\n`).
+  - Converted single-source bf16 GGUF via pinned llama.cpp (commit b20d25c0039729d5377509de1e1cd3fb6fe7e910)
+    with idempotent `scripts/patch_llama_cpp_param2.py` (provenance credited to
+    militresearch/Param2-17B-A2.4B-Thinking-GGUF for initial bailingmoe2 mapping).
+  - Applied stratified Indic+romanized importance matrix calibration (`indic_imatrix_dkl.gguf`),
+    107 Q6_K anchor pins, FP32 router preservation, and measured degrade-one delta-KL
+    (`--dkl-probe`) mixed-precision quantization.
+  - Added reproducible benchmark logs, KL-divergence reports, KV-cache benchmarks,
+    and GPU Watt/Joule energy measurements.
+
+Naming & Endorsement Notice (per https://bharatgen.com/licence/#names):
+  - Released under the independent names `SubParam-9G-dKL` (log ID: `S1_9.0gib`) and
+    `SubParam-Max` (log ID: `Q4_K_M_clean`).
+  - Not affiliated with or endorsed by BharatGen.

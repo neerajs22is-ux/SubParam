@@ -1,0 +1,57 @@
+
+[eval:Q4_K_M_clean] total=3140 resume_skip=0 todo=3140
+
+[CELL3_ERROR]
+Traceback (most recent call last):
+  File "/tmp/ipykernel_525/1178489334.py", line 330, in <cell line: 0>
+    wait_for_health(180)
+    ~~~~~~~~~~~~~~~^^^^^
+  File "/tmp/ipykernel_525/1178489334.py", line 173, in wait_for_health
+    raise RuntimeError('llama-server failed health check')
+RuntimeError: llama-server failed health check
+
+
+[eval:Q4_K_M_clean] total=3140 resume_skip=0 todo=3140
+  [Q4_K_M_clean] 250/3140 (144.5s elapsed, ETA 1670.4s, errs=0)
+  [Q4_K_M_clean] 500/3140 (169.4s elapsed, ETA 894.6s, errs=0)
+  [Q4_K_M_clean] 750/3140 (191.3s elapsed, ETA 609.6s, errs=0)
+  [Q4_K_M_clean] 1000/3140 (211.0s elapsed, ETA 451.6s, errs=0)
+  [Q4_K_M_clean] 1250/3140 (232.4s elapsed, ETA 351.4s, errs=0)
+  [Q4_K_M_clean] 1500/3140 (247.5s elapsed, ETA 270.6s, errs=0)
+  [Q4_K_M_clean] 1750/3140 (257.7s elapsed, ETA 204.7s, errs=0)
+  [Q4_K_M_clean] 2000/3140 (267.9s elapsed, ETA 152.7s, errs=0)
+  [Q4_K_M_clean] 2250/3140 (280.5s elapsed, ETA 111.0s, errs=0)
+  [Q4_K_M_clean] 2500/3140 (306.8s elapsed, ETA 78.5s, errs=0)
+  [Q4_K_M_clean] 2750/3140 (315.6s elapsed, ETA 44.8s, errs=0)
+  [Q4_K_M_clean] 3000/3140 (630.4s elapsed, ETA 29.4s, errs=0)
+  [Q4_K_M_clean] 3140/3140 (694.5s elapsed, ETA 0.0s, errs=0)
+
+[eval:P1_conservative] total=3140 resume_skip=0 todo=3140
+  [P1_conservative] 250/3140 (130.5s elapsed, ETA 1508.4s, errs=0)
+  [P1_conservative] 500/3140 (156.5s elapsed, ETA 826.4s, errs=0)
+  [P1_conservative] 750/3140 (179.7s elapsed, ETA 572.6s, errs=0)
+  [P1_conservative] 1000/3140 (200.4s elapsed, ETA 428.9s, errs=0)
+  [P1_conservative] 1250/3140 (222.4s elapsed, ETA 336.2s, errs=0)
+  [P1_conservative] 1500/3140 (237.4s elapsed, ETA 259.6s, errs=0)
+  [P1_conservative] 1750/3140 (247.6s elapsed, ETA 196.7s, errs=0)
+  [P1_conservative] 2000/3140 (257.6s elapsed, ETA 146.9s, errs=0)
+  [P1_conservative] 2250/3140 (269.9s elapsed, ETA 106.8s, errs=0)
+  [P1_conservative] 2500/3140 (296.7s elapsed, ETA 76.0s, errs=0)
+  [P1_conservative] 2750/3140 (305.3s elapsed, ETA 43.3s, errs=0)
+  [P1_conservative] 3000/3140 (639.9s elapsed, ETA 29.9s, errs=0)
+  [P1_conservative] 3140/3140 (703.2s elapsed, ETA 0.0s, errs=0)
+
+[eval:P2_balanced] total=3140 resume_skip=0 todo=3140
+  [P2_balanced] 250/3140 (121.2s elapsed, ETA 1400.6s, errs=0)
+  [P2_balanced] 500/3140 (148.5s elapsed, ETA 783.9s, errs=0)
+  [P2_balanced] 750/3140 (172.9s elapsed, ETA 550.9s, errs=0)
+  [P2_balanced] 1000/3140 (194.4s elapsed, ETA 416.0s, errs=0)
+  [P2_balanced] 1250/3140 (217.3s elapsed, ETA 328.6s, errs=0)
+  [P2_balanced] 1500/3140 (233.0s elapsed, ETA 254.7s, errs=0)
+  [P2_balanced] 1750/3140 (243.1s elapsed, ETA 193.1s, errs=0)
+  [P2_balanced] 2000/3140 (253.2s elapsed, ETA 144.3s, errs=0)
+  [P2_balanced] 2250/3140 (266.0s elapsed, ETA 105.2s, errs=0)
+  [P2_balanced] 2500/3140 (293.8s elapsed, ETA 75.2s, errs=0)
+  [P2_balanced] 2750/3140 (302.5s elapsed, ETA 42.9s, errs=0)
+  [P2_balanced] 3000/3140 (602.6s elapsed, ETA 28.1s, errs=0)
+  [P2_balanced] 3140/3140 (662.9s elapsed, ETA 0.0s, errs=0)

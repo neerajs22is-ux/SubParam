@@ -1,0 +1,88 @@
+{
+  "generated_at_utc": "2026-12-28T19:22:07.518746+00:00",
+  "model": "c:\\SubToken\\models\\Param2-17B-A2.4B-Thinking-Q4_K_M.gguf",
+  "ncmoe": 12,
+  "server_flags": "-ngl 99 -ncmoe 12 -c 4096 --jinja --chat-template-file C:\\SubToken\\configs\\param2_chat_template.jinja --reasoning off --no-reasoning-preserve",
+  "stop_tokens": [
+    "<<|EOS|>>",
+    "<|im_end|>",
+    "<|im_start|>"
+  ],
+  "system_prompt": "You are a helpful assistant.",
+  "checks_passed": false,
+  "failures": [
+    "en_arith: expected '427' in content"
+  ],
+  "results": [
+    {
+      "id": "en",
+      "prompt": "Explain in two sentences why the sky appears blue.",
+      "finish_reason": "stop",
+      "latency_s": 5.578,
+      "prompt_tokens": 35,
+      "completion_tokens": 44,
+      "predicted_per_second": 28.690766910871798,
+      "prompt_per_second": 8.602797531439538,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "\nThe sky looks blue because molecules in the atmosphere scatter shorter‑wavelength light (blue and violet) more efficiently than longer‑wavelength colors, and our eyes are more sensitive to blue."
+    },
+    {
+      "id": "hi",
+      "prompt": "भारत की राजधानी क्या है और इसके दो प्रमुख ऐतिहासिक स्मारक कौन से हैं? दो वाक्यों में उत्तर दें।",
+      "finish_reason": "stop",
+      "latency_s": 1.375,
+      "prompt_tokens": 49,
+      "completion_tokens": 26,
+      "predicted_per_second": 49.80010238901051,
+      "prompt_per_second": 40.37741002666097,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "\nभारत की राजधानी नई दिल्ली है। इसके दो प्रमुख ऐतिहासिक स्मारक लाल किला और कुतुब मीनार हैं।"
+    },
+    {
+      "id": "kn",
+      "prompt": "ಕರ್ನಾಟಕದ ರಾಜಧಾನಿ ಯಾವುದು? ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ.",
+      "finish_reason": "stop",
+      "latency_s": 0.437,
+      "prompt_tokens": 43,
+      "completion_tokens": 13,
+      "predicted_per_second": 54.01293609819552,
+      "prompt_per_second": 139.31318599305425,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "\nಕರ್ನಾಟಕದ ರಾಜಧಾನಿ ಬೆಂಗಳೂರು."
+    },
+    {
+      "id": "ta",
+      "prompt": "தமிழ்நாட்டின் தலைநகரம் எது? ஒரு வாக்கியத்தில் பதில் அளிக்கவும்.",
+      "finish_reason": "stop",
+      "latency_s": 0.328,
+      "prompt_tokens": 43,
+      "completion_tokens": 7,
+      "predicted_per_second": 49.98625378021045,
+      "prompt_per_second": 139.16224329536192,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "\nசென்னை."
+    },
+    {
+      "id": "en_arith",
+      "prompt": "Compute 17 * 24 + 19.",
+      "finish_reason": "stop",
+      "latency_s": 0.75,
+      "prompt_tokens": 37,
+      "completion_tokens": 22,
+      "predicted_per_second": 44.64228772592186,
+      "prompt_per_second": 79.23473650848531,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "\nThe result of 17 * 24 + 19 is **421**."
+    }
+  ]
+}

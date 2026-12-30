@@ -1,0 +1,78 @@
+{
+  "generated_at_utc": "2026-12-28T19:17:48.613424+00:00",
+  "model": "c:\\SubToken\\models\\Param2-17B-A2.4B-Thinking-Q4_K_M.gguf",
+  "ncmoe": 12,
+  "server_flags": "-ngl 99 -ncmoe 12 -c 4096 --jinja --reasoning off",
+  "results": [
+    {
+      "id": "en",
+      "prompt": "Explain in two sentences why the sky appears blue.",
+      "finish_reason": "length",
+      "latency_s": 8.047,
+      "prompt_tokens": 25,
+      "completion_tokens": 256,
+      "predicted_per_second": 43.42416760979418,
+      "prompt_per_second": 11.568750306571882,
+      "think_tag_in_content": true,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "<think>\n## Initial Premise Validation & Contextual Framing\nI first ask: does the request make sense? The user asks for an explanation of a well‑known atmospheric phenomenon in exactly two sentences. That is a perfectly valid request; there is no hidden paradox or impossible condition. The only potential trap is that the user might expect a *trick* answer (e.g., “because the sky is blue”) rather than a scientific one. I must therefore be vigilant not to fall for the temptation of a tautology.\n\n## Trap Detection Loop\nMy intuitive answer would be: “The sky is blue because of the way the atmosphere scatters sunlight.” That is essentially correct, but I need to verify whether the user is looking for a deeper mechanism (Rayleigh scattering) or a simpler lay‑person description. I also consider whether the user might be testing my ability to obey the two‑sentence constraint. If I give more than two sentences, I fail the task. If I give fewer, I might be too vague. So I must craft exactly two concise sentences that are both accurate and complete"
+    },
+    {
+      "id": "hi",
+      "prompt": "भारत की राजधानी क्या है और इसके दो प्रमुख ऐतिहासिक स्मारक कौन से हैं? दो वाक्यों में उत्तर दें।",
+      "finish_reason": "stop",
+      "latency_s": 2.656,
+      "prompt_tokens": 39,
+      "completion_tokens": 98,
+      "predicted_per_second": 54.07457497105337,
+      "prompt_per_second": 47.151163001570495,
+      "think_tag_in_content": true,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "<|THINK|>\n### तथ्यों का विश्लेषण\n* भारत की राजधानी नई दिल्ली है।\n* नई दिल्ली में स्थित दो प्रमुख ऐतिहासिक स्मारक कुतुब मीनार और हुमायूँ का मकबरा हैं।\n* उपयोगकर्ता ने दो वाक्यों में उत्तर देने का निर्देश दिया है।\n</|THINK|>\nभारत की राजधानी नई दिल्ली है। इसके दो प्रमुख ऐतिहासिक स्मारक कुतुब मीनार और हुमायूँ का मकबरा हैं।"
+    },
+    {
+      "id": "kn",
+      "prompt": "ಕರ್ನಾಟಕದ ರಾಜಧಾನಿ ಯಾವುದು? ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ.",
+      "finish_reason": "stop",
+      "latency_s": 1.782,
+      "prompt_tokens": 33,
+      "completion_tokens": 51,
+      "predicted_per_second": 50.45108313430381,
+      "prompt_per_second": 42.228486825351936,
+      "think_tag_in_content": true,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "<|THINK|>\n### ವಿಶ್ಲೇಷಣೆ\n* ಕರ್ನಾಟಕದ ರಾಜಧಾನಿ ಬೆಂಗಳೂರು.\n* ಬಳಕೆದಾರರು ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರವನ್ನು ಕೇಳಿದ್ದಾರೆ.\n</|THINK|>\nಕರ್ನಾಟಕದ ರಾಜಧಾನಿ ಬೆಂಗಳೂರು."
+    },
+    {
+      "id": "ta",
+      "prompt": "தமிழ்நாட்டின் தலைநகரம் எது? ஒரு வாக்கியத்தில் பதில் அளிக்கவும்.",
+      "finish_reason": "stop",
+      "latency_s": 0.875,
+      "prompt_tokens": 33,
+      "completion_tokens": 6,
+      "predicted_per_second": 52.258617446016856,
+      "prompt_per_second": 43.49442085201617,
+      "think_tag_in_content": false,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "<சந்தி>\n"
+    },
+    {
+      "id": "en_arith",
+      "prompt": "Compute 17 * 24 + 19.",
+      "finish_reason": "length",
+      "latency_s": 4.953,
+      "prompt_tokens": 27,
+      "completion_tokens": 256,
+      "predicted_per_second": 53.874028577320004,
+      "prompt_per_second": 113.01350511386111,
+      "think_tag_in_content": true,
+      "reasoning_content_nonempty": false,
+      "reasoning_content": "",
+      "content": "<think>\n## Initial Premise Validation & Naïve Computation\nI first read the problem: *Compute 17 * 24 + 19.* The most straightforward interpretation is ordinary arithmetic using the standard order of operations (multiplication before addition). So I would compute 17 × 24 = 408 and then add 19 to get 427. That seems trivial, but the instruction tells me to suspect a trap.\n\n## Trap Detection Loop – Is There a Hidden Meaning?\n- **Could the asterisk be something other than multiplication?** In most contexts it denotes multiplication, but in programming it can mean exponentiation (e.g., in some languages `*` is not used for that). The problem statement gives no programming context, so the default mathematical meaning is likely intended.\n- **Is there any wordplay or linguistic trick?** The phrase “Compute 17 * 24 + 19” contains no ambiguous words like “survivors” or “buried”. No hidden qualifiers such as “in base‑something” are present.\n- **Might the numbers be in a"
+    }
+  ]
+}

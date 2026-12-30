@@ -1,0 +1,532 @@
+{
+  "generated_utc": "2026-12-29T16:42:17.223992+00:00",
+  "model": "c:\\SubToken\\models\\Param2-17B-A2.4B-Thinking-Q4_K_M.gguf",
+  "suite": "C:\\SubToken\\evals\\tier_L.jsonl",
+  "counts": {
+    "gsm8k_indic": 30,
+    "gsm8k_indic_roman": 20
+  },
+  "ngl": 99,
+  "ncmoe": 12,
+  "kv_type": "q4_0",
+  "max_tokens": 512,
+  "price_assumptions_inr": {
+    "laptop_amort_power_inr_per_hr": 8.0,
+    "colab_l4_inr_per_hr": 45.0,
+    "cloud_api_inr_per_1m_tokens": 50.0
+  },
+  "budgets": [
+    {
+      "budget": 0,
+      "combined": {
+        "n": 50,
+        "correct": 24,
+        "acc_pct": 48.0,
+        "gold_in_ans_pct": 50.0,
+        "ci95": [
+          34.8,
+          61.49
+        ],
+        "think_tok_avg": 0,
+        "ans_tok_avg": 168.4,
+        "total_tok_avg": 168.4,
+        "think_share_pct": 0.0,
+        "budget_hits": 0,
+        "trunc_count": 0,
+        "effective_tok_s": 35.75,
+        "elapsed_s": 235.58,
+        "avg_power_w": 35.6,
+        "energy_j_total": 8386.6,
+        "j_per_answer": 167.7,
+        "j_per_correct": 349.4,
+        "inr_per_correct_laptop": 0.02181
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 19,
+          "acc_pct": 63.33,
+          "gold_in_ans_pct": 63.33,
+          "ci95": [
+            45.51,
+            78.13
+          ],
+          "think_tok_avg": 0,
+          "ans_tok_avg": 205.6,
+          "total_tok_avg": 205.6,
+          "think_share_pct": 0.0,
+          "budget_hits": 0,
+          "trunc_count": 0,
+          "effective_tok_s": 36.64,
+          "elapsed_s": 235.58,
+          "avg_power_w": 35.6,
+          "energy_j_total": 8386.6,
+          "j_per_answer": 279.6,
+          "j_per_correct": 441.4,
+          "inr_per_correct_laptop": 0.02755
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 5,
+          "acc_pct": 25.0,
+          "gold_in_ans_pct": 30.0,
+          "ci95": [
+            11.19,
+            46.87
+          ],
+          "think_tok_avg": 0,
+          "ans_tok_avg": 112.6,
+          "total_tok_avg": 112.6,
+          "think_share_pct": 0.0,
+          "budget_hits": 0,
+          "trunc_count": 0,
+          "effective_tok_s": 33.51,
+          "elapsed_s": 235.58,
+          "avg_power_w": 35.6,
+          "energy_j_total": 8386.6,
+          "j_per_answer": 419.3,
+          "j_per_correct": 1677.3,
+          "inr_per_correct_laptop": 0.1047
+        }
+      },
+      "gpu": {
+        "samples": 406,
+        "peak_vram_mib": 5602.0,
+        "start_temp_c": 72.0,
+        "peak_temp_c": 88.0,
+        "end_temp_c": 76.0,
+        "median_clock_mhz": 2167.5,
+        "min_clock_mhz": 1080.0,
+        "avg_power_w": 35.6
+      }
+    },
+    {
+      "budget": 64,
+      "combined": {
+        "n": 50,
+        "correct": 6,
+        "acc_pct": 12.0,
+        "gold_in_ans_pct": 14.0,
+        "ci95": [
+          5.62,
+          23.81
+        ],
+        "think_tok_avg": 64,
+        "ans_tok_avg": 35.3,
+        "total_tok_avg": 99.3,
+        "think_share_pct": 64.5,
+        "budget_hits": 50,
+        "trunc_count": 0,
+        "effective_tok_s": 40.36,
+        "elapsed_s": 123.08,
+        "avg_power_w": 23.46,
+        "energy_j_total": 2887.4,
+        "j_per_answer": 57.7,
+        "j_per_correct": 481.2,
+        "inr_per_correct_laptop": 0.04558
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 6,
+          "acc_pct": 20.0,
+          "gold_in_ans_pct": 20.0,
+          "ci95": [
+            9.5,
+            37.31
+          ],
+          "think_tok_avg": 64,
+          "ans_tok_avg": 38.8,
+          "total_tok_avg": 102.8,
+          "think_share_pct": 62.3,
+          "budget_hits": 30,
+          "trunc_count": 0,
+          "effective_tok_s": 40.33,
+          "elapsed_s": 123.08,
+          "avg_power_w": 23.46,
+          "energy_j_total": 2887.4,
+          "j_per_answer": 96.2,
+          "j_per_correct": 481.2,
+          "inr_per_correct_laptop": 0.04558
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 0,
+          "acc_pct": 0.0,
+          "gold_in_ans_pct": 5.0,
+          "ci95": [
+            0.0,
+            16.11
+          ],
+          "think_tok_avg": 64,
+          "ans_tok_avg": 30.2,
+          "total_tok_avg": 94.2,
+          "think_share_pct": 67.9,
+          "budget_hits": 20,
+          "trunc_count": 0,
+          "effective_tok_s": 40.41,
+          "elapsed_s": 123.08,
+          "avg_power_w": 23.46,
+          "energy_j_total": 2887.4,
+          "j_per_answer": 144.4,
+          "j_per_correct": null,
+          "inr_per_correct_laptop": null
+        }
+      },
+      "gpu": {
+        "samples": 212,
+        "peak_vram_mib": 5605.0,
+        "start_temp_c": 75.0,
+        "peak_temp_c": 86.0,
+        "end_temp_c": 68.0,
+        "median_clock_mhz": 1200.0,
+        "min_clock_mhz": 1065.0,
+        "avg_power_w": 23.46
+      }
+    },
+    {
+      "budget": 128,
+      "combined": {
+        "n": 50,
+        "correct": 13,
+        "acc_pct": 26.0,
+        "gold_in_ans_pct": 30.0,
+        "ci95": [
+          15.87,
+          39.55
+        ],
+        "think_tok_avg": 127.8,
+        "ans_tok_avg": 58.8,
+        "total_tok_avg": 186.5,
+        "think_share_pct": 68.5,
+        "budget_hits": 49,
+        "trunc_count": 0,
+        "effective_tok_s": 42.1,
+        "elapsed_s": 221.52,
+        "avg_power_w": 22.24,
+        "energy_j_total": 4926.5,
+        "j_per_answer": 98.5,
+        "j_per_correct": 379.0,
+        "inr_per_correct_laptop": 0.03787
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 11,
+          "acc_pct": 36.67,
+          "gold_in_ans_pct": 36.67,
+          "ci95": [
+            21.87,
+            54.49
+          ],
+          "think_tok_avg": 128,
+          "ans_tok_avg": 61.1,
+          "total_tok_avg": 189.1,
+          "think_share_pct": 67.7,
+          "budget_hits": 30,
+          "trunc_count": 0,
+          "effective_tok_s": 42.04,
+          "elapsed_s": 221.52,
+          "avg_power_w": 22.24,
+          "energy_j_total": 4926.5,
+          "j_per_answer": 164.2,
+          "j_per_correct": 447.9,
+          "inr_per_correct_laptop": 0.04475
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 2,
+          "acc_pct": 10.0,
+          "gold_in_ans_pct": 20.0,
+          "ci95": [
+            2.79,
+            30.1
+          ],
+          "think_tok_avg": 127.4,
+          "ans_tok_avg": 55.2,
+          "total_tok_avg": 182.7,
+          "think_share_pct": 69.7,
+          "budget_hits": 19,
+          "trunc_count": 0,
+          "effective_tok_s": 42.21,
+          "elapsed_s": 221.52,
+          "avg_power_w": 22.24,
+          "energy_j_total": 4926.5,
+          "j_per_answer": 246.3,
+          "j_per_correct": 2463.2,
+          "inr_per_correct_laptop": 0.24613
+        }
+      },
+      "gpu": {
+        "samples": 381,
+        "peak_vram_mib": 5605.0,
+        "start_temp_c": 67.0,
+        "peak_temp_c": 86.0,
+        "end_temp_c": 70.0,
+        "median_clock_mhz": 1170.0,
+        "min_clock_mhz": 1020.0,
+        "avg_power_w": 22.24
+      }
+    },
+    {
+      "budget": 192,
+      "combined": {
+        "n": 50,
+        "correct": 18,
+        "acc_pct": 36.0,
+        "gold_in_ans_pct": 36.0,
+        "ci95": [
+          24.14,
+          49.86
+        ],
+        "think_tok_avg": 186.0,
+        "ans_tok_avg": 34.4,
+        "total_tok_avg": 220.3,
+        "think_share_pct": 84.4,
+        "budget_hits": 39,
+        "trunc_count": 0,
+        "effective_tok_s": 42.55,
+        "elapsed_s": 258.91,
+        "avg_power_w": 23.17,
+        "energy_j_total": 5998.9,
+        "j_per_answer": 120.0,
+        "j_per_correct": 333.3,
+        "inr_per_correct_laptop": 0.03196
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 15,
+          "acc_pct": 50.0,
+          "gold_in_ans_pct": 50.0,
+          "ci95": [
+            33.15,
+            66.85
+          ],
+          "think_tok_avg": 187.5,
+          "ans_tok_avg": 35.8,
+          "total_tok_avg": 223.3,
+          "think_share_pct": 84.0,
+          "budget_hits": 25,
+          "trunc_count": 0,
+          "effective_tok_s": 42.45,
+          "elapsed_s": 258.91,
+          "avg_power_w": 23.17,
+          "energy_j_total": 5998.9,
+          "j_per_answer": 200.0,
+          "j_per_correct": 399.9,
+          "inr_per_correct_laptop": 0.03836
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 3,
+          "acc_pct": 15.0,
+          "gold_in_ans_pct": 15.0,
+          "ci95": [
+            5.24,
+            36.04
+          ],
+          "think_tok_avg": 183.7,
+          "ans_tok_avg": 32.2,
+          "total_tok_avg": 215.8,
+          "think_share_pct": 85.1,
+          "budget_hits": 14,
+          "trunc_count": 0,
+          "effective_tok_s": 42.7,
+          "elapsed_s": 258.91,
+          "avg_power_w": 23.17,
+          "energy_j_total": 5998.9,
+          "j_per_answer": 299.9,
+          "j_per_correct": 1999.6,
+          "inr_per_correct_laptop": 0.19178
+        }
+      },
+      "gpu": {
+        "samples": 444,
+        "peak_vram_mib": 5588.0,
+        "start_temp_c": 70.0,
+        "peak_temp_c": 87.0,
+        "end_temp_c": 69.0,
+        "median_clock_mhz": 1185.0,
+        "min_clock_mhz": 1095.0,
+        "avg_power_w": 23.17
+      }
+    },
+    {
+      "budget": 256,
+      "combined": {
+        "n": 50,
+        "correct": 24,
+        "acc_pct": 48.0,
+        "gold_in_ans_pct": 52.0,
+        "ci95": [
+          34.8,
+          61.49
+        ],
+        "think_tok_avg": 229.8,
+        "ans_tok_avg": 34.2,
+        "total_tok_avg": 264.0,
+        "think_share_pct": 87.0,
+        "budget_hits": 26,
+        "trunc_count": 0,
+        "effective_tok_s": 42.84,
+        "elapsed_s": 308.11,
+        "avg_power_w": 23.79,
+        "energy_j_total": 7329.9,
+        "j_per_answer": 146.6,
+        "j_per_correct": 305.4,
+        "inr_per_correct_laptop": 0.02853
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 20,
+          "acc_pct": 66.67,
+          "gold_in_ans_pct": 66.67,
+          "ci95": [
+            48.78,
+            80.77
+          ],
+          "think_tok_avg": 233.9,
+          "ans_tok_avg": 34.3,
+          "total_tok_avg": 268.2,
+          "think_share_pct": 87.2,
+          "budget_hits": 17,
+          "trunc_count": 0,
+          "effective_tok_s": 42.58,
+          "elapsed_s": 308.11,
+          "avg_power_w": 23.79,
+          "energy_j_total": 7329.9,
+          "j_per_answer": 244.3,
+          "j_per_correct": 366.5,
+          "inr_per_correct_laptop": 0.03423
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 4,
+          "acc_pct": 20.0,
+          "gold_in_ans_pct": 30.0,
+          "ci95": [
+            8.07,
+            41.6
+          ],
+          "think_tok_avg": 223.6,
+          "ans_tok_avg": 34.0,
+          "total_tok_avg": 257.6,
+          "think_share_pct": 86.8,
+          "budget_hits": 9,
+          "trunc_count": 0,
+          "effective_tok_s": 43.25,
+          "elapsed_s": 308.11,
+          "avg_power_w": 23.79,
+          "energy_j_total": 7329.9,
+          "j_per_answer": 366.5,
+          "j_per_correct": 1832.5,
+          "inr_per_correct_laptop": 0.17117
+        }
+      },
+      "gpu": {
+        "samples": 530,
+        "peak_vram_mib": 5586.0,
+        "start_temp_c": 69.0,
+        "peak_temp_c": 86.0,
+        "end_temp_c": 69.0,
+        "median_clock_mhz": 1200.0,
+        "min_clock_mhz": 1020.0,
+        "avg_power_w": 23.79
+      }
+    },
+    {
+      "budget": -1,
+      "combined": {
+        "n": 50,
+        "correct": 31,
+        "acc_pct": 62.0,
+        "gold_in_ans_pct": 66.0,
+        "ci95": [
+          48.15,
+          74.14
+        ],
+        "think_tok_avg": 274.6,
+        "ans_tok_avg": 41.3,
+        "total_tok_avg": 315.9,
+        "think_share_pct": 86.9,
+        "budget_hits": 0,
+        "trunc_count": 0,
+        "effective_tok_s": 43.44,
+        "elapsed_s": 363.62,
+        "avg_power_w": 24.25,
+        "energy_j_total": 8817.9,
+        "j_per_answer": 176.4,
+        "j_per_correct": 284.4,
+        "inr_per_correct_laptop": 0.02607
+      },
+      "by_task": {
+        "gsm8k_indic": {
+          "n": 30,
+          "correct": 25,
+          "acc_pct": 83.33,
+          "gold_in_ans_pct": 83.33,
+          "ci95": [
+            66.44,
+            92.66
+          ],
+          "think_tok_avg": 285.7,
+          "ans_tok_avg": 41.5,
+          "total_tok_avg": 327.2,
+          "think_share_pct": 87.3,
+          "budget_hits": 0,
+          "trunc_count": 0,
+          "effective_tok_s": 43.32,
+          "elapsed_s": 363.62,
+          "avg_power_w": 24.25,
+          "energy_j_total": 8817.9,
+          "j_per_answer": 293.9,
+          "j_per_correct": 352.7,
+          "inr_per_correct_laptop": 0.03232
+        },
+        "gsm8k_indic_roman": {
+          "n": 20,
+          "correct": 6,
+          "acc_pct": 30.0,
+          "gold_in_ans_pct": 40.0,
+          "ci95": [
+            14.55,
+            51.9
+          ],
+          "think_tok_avg": 258,
+          "ans_tok_avg": 41.0,
+          "total_tok_avg": 299.1,
+          "think_share_pct": 86.3,
+          "budget_hits": 0,
+          "trunc_count": 0,
+          "effective_tok_s": 43.64,
+          "elapsed_s": 363.62,
+          "avg_power_w": 24.25,
+          "energy_j_total": 8817.9,
+          "j_per_answer": 440.9,
+          "j_per_correct": 1469.6,
+          "inr_per_correct_laptop": 0.13468
+        }
+      },
+      "gpu": {
+        "samples": 624,
+        "peak_vram_mib": 5582.0,
+        "start_temp_c": 69.0,
+        "peak_temp_c": 86.0,
+        "end_temp_c": 69.0,
+        "median_clock_mhz": 1200.0,
+        "min_clock_mhz": 1050.0,
+        "avg_power_w": 24.25
+      }
+    }
+  ],
+  "pass3_summary": {
+    "budget": -1,
+    "temperature": 0.6,
+    "n": 10,
+    "all_3_correct": 3,
+    "pass_at_1_pct": 53.33,
+    "pass_pow_3_pct": 30.0
+  }
+}

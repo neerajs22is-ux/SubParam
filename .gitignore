@@ -1,0 +1,33 @@
+# Large model weights, logits, and binary artifacts (hosted on Hugging Face, not Git)
+*.gguf
+*.logits
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+models/
+
+# Local caches & temporary downloads
+evals/_cache_*.jsonl
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.tmp
+*.bak
+
+# Secrets & environment files
+.env
+.env.*
+credentials*
+*secret*
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,93 @@
+{
+  "allow_requantize_used": false,
+  "artifacts": [
+    {
+      "base_type": "Q4_K_M",
+      "bytes": 10543620448,
+      "file": "SubToken-Param2-Q4_K_M_clean.gguf",
+      "gib": 9.82,
+      "imatrix": null,
+      "name": "Q4_K_M_clean",
+      "path": "/content/quants/SubToken-Param2-Q4_K_M_clean.gguf",
+      "sha256": "5f39916a6e73e6027d0e1a8bcf8a746f23e2211443a4504da3d1c7b1ba237ea3",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": null
+    },
+    {
+      "base_type": "Q3_K_M",
+      "bytes": 8373690944,
+      "file": "SubToken-Param2-Q3_K_M_en_im.gguf",
+      "gib": 7.799,
+      "imatrix": "en_imatrix.gguf",
+      "name": "Q3_K_M_en_im",
+      "path": "/content/quants/SubToken-Param2-Q3_K_M_en_im.gguf",
+      "sha256": "0788f2b80baa135ce95df1f241acbb69abe4b5b4141d08f3bb6783efe23e475b",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": null
+    },
+    {
+      "base_type": "Q3_K_M",
+      "bytes": 8373690944,
+      "file": "SubToken-Param2-Q3_K_M_indic_im.gguf",
+      "gib": 7.799,
+      "imatrix": "indic_imatrix.gguf",
+      "name": "Q3_K_M_indic_im",
+      "path": "/content/quants/SubToken-Param2-Q3_K_M_indic_im.gguf",
+      "sha256": "c18a9f567620a503bd34dde68fa79b1b407c96f30cc24385ebb0f38f5beecf30",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": null
+    },
+    {
+      "base_type": "Q4_K_M",
+      "bytes": 9855328832,
+      "file": "SubToken-Param2-P1_conservative.gguf",
+      "gib": 9.178,
+      "imatrix": "indic_imatrix.gguf",
+      "name": "P1_conservative",
+      "path": "/content/quants/SubToken-Param2-P1_conservative.gguf",
+      "sha256": "dbe648ebd0a1f1960c8b213c880616474102b0155813728b5b23e775f1e515ab",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": "tensor_types_P1.txt"
+    },
+    {
+      "base_type": "Q4_K_M",
+      "bytes": 8794169920,
+      "file": "SubToken-Param2-P2_balanced.gguf",
+      "gib": 8.19,
+      "imatrix": "indic_imatrix.gguf",
+      "name": "P2_balanced",
+      "path": "/content/quants/SubToken-Param2-P2_balanced.gguf",
+      "sha256": "5cb0588e86dcd02b0c3a1a51027dbb5f90c1da9df6f582532809548b2b534d7a",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": "tensor_types_P2.txt"
+    },
+    {
+      "base_type": "Q3_K_M",
+      "bytes": 7724622400,
+      "file": "SubToken-Param2-P3_aggressive_8gb.gguf",
+      "gib": 7.194,
+      "imatrix": "indic_imatrix.gguf",
+      "name": "P3_aggressive_8gb",
+      "path": "/content/quants/SubToken-Param2-P3_aggressive_8gb.gguf",
+      "sha256": "ac11d4cd53b325491538dbb0c1c4d5cc0b7b9b6b42a649858880115a8d090a5a",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": "tensor_types_P3.txt"
+    },
+    {
+      "base_type": "Q4_K_M",
+      "bytes": 6667657792,
+      "file": "SubToken-Param2-P4_ultra_edge.gguf",
+      "gib": 6.21,
+      "imatrix": "indic_imatrix.gguf",
+      "name": "P4_ultra_edge",
+      "path": "/content/quants/SubToken-Param2-P4_ultra_edge.gguf",
+      "sha256": "b586776c810eeeece2ea34a4489eb2b276d5c1c7d1d347a24b3204a6cdab3e0a",
+      "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+      "tensor_type_file": "tensor_types_P4.txt"
+    }
+  ],
+  "bf16_ref_logits_bytes": 1044545428,
+  "bf16_ref_logits_sha256": "023eaed0c064638a99a2242a9946bd05015cf90f6a3fd881eff9b9be954258b4",
+  "schema_version": "iter_02.quant_manifest.v1",
+  "source_bf16_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306"
+}

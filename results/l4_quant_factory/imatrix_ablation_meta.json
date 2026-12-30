@@ -1,0 +1,24 @@
+{
+  "bf16_ncmoe": 12,
+  "bf16_ref_logits": {
+    "bytes": 1044545428,
+    "chunks": 16,
+    "file": "bf16_ref.logits",
+    "sha256": "023eaed0c064638a99a2242a9946bd05015cf90f6a3fd881eff9b9be954258b4"
+  },
+  "chunks": 128,
+  "ctx": 512,
+  "matched_budget_ratio_en_vs_indic": 0.9671,
+  "outputs": {
+    "en": {
+      "bytes": 65444704,
+      "file": "en_imatrix.gguf",
+      "sha256": "ea48cc503ecf20c93acde377788fdf7441d3ea415ccd70b09ce385d743eab933"
+    },
+    "indic": {
+      "bytes": 65444704,
+      "file": "indic_imatrix.gguf",
+      "sha256": "7e2ed86f819082c655df3f71d95603893e62fe07a7a49505fd060728fc7f3784"
+    }
+  }
+}

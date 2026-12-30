@@ -1,0 +1,17 @@
+{
+  "architecture_gguf": "bailingmoe2",
+  "bf16_gguf_bytes": 34840300992,
+  "bf16_gguf_path": "/content/bf16_param2.gguf",
+  "bf16_gguf_sha256": "129fd7a67e73db1a64322c7eacfddcc1f308499b4afda9ee2d788671298d7306",
+  "chat_template_sha256": "9bbe5de21feeb26c915d640a2450639576484cc24271654306d34e91186426a8",
+  "converter_patch": "patch_llama_cpp_param2.py",
+  "eos_normalization": {
+    "bos_token_id": 2,
+    "eos_token_id": 3,
+    "eot_token_id": 22
+  },
+  "has_output_weight": true,
+  "llama_cpp_commit": "b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "source_repo": "bharatgenai/Param2-17B-A2.4B-Thinking",
+  "tensor_count": 292
+}

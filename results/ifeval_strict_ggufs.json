@@ -1,0 +1,65 @@
+{
+  "bf16_tier_F": {
+    "n_prompts": 300,
+    "prompt_correct": 101,
+    "prompt_strict_pct": 33.67,
+    "n_instructions": 452,
+    "inst_correct": 212,
+    "inst_strict_pct": 46.9,
+    "constraint_types_covered": 25
+  },
+  "bf16_tier_P_subset": {
+    "n_prompts": 100,
+    "prompt_correct": 27,
+    "prompt_strict_pct": 27.0,
+    "n_instructions": 147,
+    "inst_correct": 57,
+    "inst_strict_pct": 38.78,
+    "constraint_types_covered": 24
+  },
+  "Q4_K_M_clean_tier_P": {
+    "n_prompts": 100,
+    "prompt_correct": 60,
+    "prompt_strict_pct": 60.0,
+    "n_instructions": 147,
+    "inst_correct": 103,
+    "inst_strict_pct": 70.07,
+    "constraint_types_covered": 24
+  },
+  "P1_conservative_tier_P": {
+    "n_prompts": 100,
+    "prompt_correct": 65,
+    "prompt_strict_pct": 65.0,
+    "n_instructions": 147,
+    "inst_correct": 108,
+    "inst_strict_pct": 73.47,
+    "constraint_types_covered": 24
+  },
+  "P2_balanced_tier_P": {
+    "n_prompts": 100,
+    "prompt_correct": 58,
+    "prompt_strict_pct": 58.0,
+    "n_instructions": 147,
+    "inst_correct": 100,
+    "inst_strict_pct": 68.03,
+    "constraint_types_covered": 24
+  },
+  "S1_9.0gib_tier_F": {
+    "n_prompts": 300,
+    "prompt_correct": 182,
+    "prompt_strict_pct": 60.67,
+    "n_instructions": 452,
+    "inst_correct": 315,
+    "inst_strict_pct": 69.69,
+    "constraint_types_covered": 25
+  },
+  "S1_9.0gib_tier_P_subset": {
+    "n_prompts": 100,
+    "prompt_correct": 62,
+    "prompt_strict_pct": 62.0,
+    "n_instructions": 147,
+    "inst_correct": 104,
+    "inst_strict_pct": 70.75,
+    "constraint_types_covered": 24
+  }
+}

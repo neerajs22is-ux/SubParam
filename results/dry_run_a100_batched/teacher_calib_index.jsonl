@@ -1,0 +1,10 @@
+{"row": 0, "sample_id": "arc_indic:bn:Mercury_411732", "task": "arc_challenge_indic", "lang": "bn", "prompt_tokens": 179}
+{"row": 1, "sample_id": "gsm8k_indic_roman:bn_roman:1297", "task": "gsm8k_indic_roman", "lang": "bn_roman", "prompt_tokens": 256}
+{"row": 2, "sample_id": "sanskriti:7032", "task": "sanskriti", "lang": "en", "prompt_tokens": 129}
+{"row": 3, "sample_id": "mmlu_hi:high_school_mathematics:98", "task": "mmlu_hi", "lang": "hi", "prompt_tokens": 158}
+{"row": 4, "sample_id": "arc_indic:bn:Mercury_7032428", "task": "arc_challenge_indic", "lang": "bn", "prompt_tokens": 256}
+{"row": 5, "sample_id": "gsm8k_indic_roman:bn_roman:254", "task": "gsm8k_indic_roman", "lang": "bn_roman", "prompt_tokens": 255}
+{"row": 6, "sample_id": "sanskriti:19638", "task": "sanskriti", "lang": "en", "prompt_tokens": 57}
+{"row": 7, "sample_id": "mmlu_hi:security_studies:208", "task": "mmlu_hi", "lang": "hi", "prompt_tokens": 256}
+{"row": 8, "sample_id": "triviaqa_indic:bn:95", "task": "triviaqa_indic_mcq", "lang": "bn", "prompt_tokens": 256}
+{"row": 9, "sample_id": "winogrande:722", "task": "winogrande", "lang": "en", "prompt_tokens": 104}

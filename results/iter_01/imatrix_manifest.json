@@ -1,0 +1,102 @@
+{
+  "by_group": {
+    "bn": {
+      "blocks": 40,
+      "bytes": 32582,
+      "words": 2132
+    },
+    "bn_roman": {
+      "blocks": 25,
+      "bytes": 7921,
+      "words": 1207
+    },
+    "en": {
+      "blocks": 80,
+      "bytes": 65025,
+      "words": 9324
+    },
+    "gu": {
+      "blocks": 40,
+      "bytes": 26694,
+      "words": 1929
+    },
+    "hi": {
+      "blocks": 40,
+      "bytes": 63805,
+      "words": 5285
+    },
+    "hi_roman": {
+      "blocks": 25,
+      "bytes": 7133,
+      "words": 1305
+    },
+    "kn": {
+      "blocks": 40,
+      "bytes": 32367,
+      "words": 1698
+    },
+    "kn_roman": {
+      "blocks": 25,
+      "bytes": 9452,
+      "words": 1132
+    },
+    "ml": {
+      "blocks": 40,
+      "bytes": 35358,
+      "words": 1655
+    },
+    "mr": {
+      "blocks": 40,
+      "bytes": 35687,
+      "words": 2127
+    },
+    "or": {
+      "blocks": 40,
+      "bytes": 28065,
+      "words": 1835
+    },
+    "pa": {
+      "blocks": 40,
+      "bytes": 31898,
+      "words": 2574
+    },
+    "ta": {
+      "blocks": 40,
+      "bytes": 38046,
+      "words": 1781
+    },
+    "ta_roman": {
+      "blocks": 25,
+      "bytes": 7910,
+      "words": 902
+    },
+    "te": {
+      "blocks": 40,
+      "bytes": 28156,
+      "words": 1573
+    }
+  },
+  "corpus_file": "indic_imatrix_corpus.txt",
+  "corpus_sha256": "510b511675305c9eb72688a5707873bc6c2305da96b3cb488d27086d8b9f8c41",
+  "en_control_blocks": 553,
+  "en_control_by_task": {
+    "ifeval": 79,
+    "logiqa": 79,
+    "sanskriti": 79,
+    "triviaqa_en": 79,
+    "truthfulqa_mc1": 79,
+    "when2call": 79,
+    "winogrande": 79
+  },
+  "en_control_bytes": 436431,
+  "en_control_corpus_file": "en_imatrix_corpus.txt",
+  "en_control_sha256": "f8c7d9d12692a4e6a8eded48402d915bf4dbf46eb0638bf076b92b6f6f572bc0",
+  "en_control_words": 63002,
+  "matched_budget_ratio_en_vs_indic": 0.9671,
+  "schema_version": "iter_01.imatrix_manifest.v2",
+  "seed": 42,
+  "source_suite": "tier_F.jsonl",
+  "total_blocks": 580,
+  "total_bytes": 451258,
+  "total_words": 36459
+}

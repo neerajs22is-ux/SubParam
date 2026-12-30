@@ -1,0 +1,10 @@
+{
+  "winner": "S1_9.0gib",
+  "gguf": "SubToken-Param2-S1_9.0gib.gguf",
+  "gib": 8.997,
+  "metric": "kld_8k_phase1_or_mean_kld",
+  "s1_kld": 0.04557,
+  "s2_kld": 0.07559,
+  "s2_est_kld": 0.08039,
+  "reason": "Defaulted to safer S1_9.0gib (S1 8K KLD=0.04557, S2 8K KLD=0.07559)"
+}

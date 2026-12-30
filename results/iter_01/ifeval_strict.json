@@ -1,0 +1,1950 @@
+{
+  "by_constraint_type": {
+    "change_case:capital_word_frequency": {
+      "pass_pct": 71.4,
+      "passed": 10,
+      "total": 14
+    },
+    "change_case:english_capital": {
+      "pass_pct": 29.4,
+      "passed": 5,
+      "total": 17
+    },
+    "change_case:english_lowercase": {
+      "pass_pct": 52.6,
+      "passed": 10,
+      "total": 19
+    },
+    "combination:repeat_prompt": {
+      "pass_pct": 0.0,
+      "passed": 0,
+      "total": 19
+    },
+    "combination:two_responses": {
+      "pass_pct": 36.8,
+      "passed": 7,
+      "total": 19
+    },
+    "detectable_content:number_placeholders": {
+      "pass_pct": 35.7,
+      "passed": 5,
+      "total": 14
+    },
+    "detectable_content:postscript": {
+      "pass_pct": 92.3,
+      "passed": 12,
+      "total": 13
+    },
+    "detectable_format:constrained_response": {
+      "pass_pct": 0.0,
+      "passed": 0,
+      "total": 5
+    },
+    "detectable_format:json_format": {
+      "pass_pct": 25.0,
+      "passed": 2,
+      "total": 8
+    },
+    "detectable_format:multiple_sections": {
+      "pass_pct": 57.1,
+      "passed": 4,
+      "total": 7
+    },
+    "detectable_format:number_bullet_lists": {
+      "pass_pct": 76.9,
+      "passed": 10,
+      "total": 13
+    },
+    "detectable_format:number_highlighted_sections": {
+      "pass_pct": 62.5,
+      "passed": 20,
+      "total": 32
+    },
+    "detectable_format:title": {
+      "pass_pct": 76.2,
+      "passed": 16,
+      "total": 21
+    },
+    "keywords:existence": {
+      "pass_pct": 73.1,
+      "passed": 19,
+      "total": 26
+    },
+    "keywords:forbidden_words": {
+      "pass_pct": 46.2,
+      "passed": 12,
+      "total": 26
+    },
+    "keywords:frequency": {
+      "pass_pct": 63.6,
+      "passed": 14,
+      "total": 22
+    },
+    "keywords:letter_frequency": {
+      "pass_pct": 62.5,
+      "passed": 10,
+      "total": 16
+    },
+    "language:response_language": {
+      "pass_pct": 37.5,
+      "passed": 6,
+      "total": 16
+    },
+    "length_constraints:nth_paragraph_first_word": {
+      "pass_pct": 0.0,
+      "passed": 0,
+      "total": 5
+    },
+    "length_constraints:number_paragraphs": {
+      "pass_pct": 33.3,
+      "passed": 6,
+      "total": 18
+    },
+    "length_constraints:number_sentences": {
+      "pass_pct": 44.8,
+      "passed": 13,
+      "total": 29
+    },
+    "length_constraints:number_words": {
+      "pass_pct": 40.0,
+      "passed": 10,
+      "total": 25
+    },
+    "punctuation:no_comma": {
+      "pass_pct": 48.5,
+      "passed": 16,
+      "total": 33
+    },
+    "startend:end_checker": {
+      "pass_pct": 36.4,
+      "passed": 4,
+      "total": 11
+    },
+    "startend:quotation": {
+      "pass_pct": 4.2,
+      "passed": 1,
+      "total": 24
+    }
+  },
+  "hf_card_ref_pct": 34.05,
+  "inst_ci95": [
+    42.35,
+    51.51
+  ],
+  "inst_level_strict_passed": 212,
+  "inst_level_strict_pct": 46.9,
+  "n_constraints": 452,
+  "n_prompts": 300,
+  "per_prompt": [
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1001"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1005"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1012"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:102"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1021"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1069"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1072"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1082"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1092"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1094"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1098"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1107"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1128"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1139"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1147"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1148"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1154"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1162"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1180"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1219"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1242"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1248"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1251"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1258"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1259"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1262"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1265"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1268"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1286"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1287"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1305"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1307"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1314"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1322"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1332"
+    },
+    {
+      "constraints_passed": 3,
+      "constraints_total": 3,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1342"
+    },
+    {
+      "constraints_passed": 3,
+      "constraints_total": 3,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1348"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:136"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1372"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1375"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1389"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1392"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1393"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1418"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:142"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1436"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1446"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1477"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1480"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1498"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1508"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1512"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1516"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1531"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1535"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1537"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1548"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1551"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1561"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1571"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1582"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1591"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1592"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:16"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1601"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1619"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1629"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1634"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:164"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1643"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1644"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1646"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1656"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1659"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1667"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:167"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1670"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1675"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:168"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1686"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1691"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1705"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1713"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1730"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1733"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1759"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1773"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1776"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:179"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1793"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:181"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1837"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1857"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1858"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1883"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1886"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1897"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1902"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1906"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1922"
+    },
+    {
+      "constraints_passed": 3,
+      "constraints_total": 3,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1928"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1936"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1954"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:1996"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:1999"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2015"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2034"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2041"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2070"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2071"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2107"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2142"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2143"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:218"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2180"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2209"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2239"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2243"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2247"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2253"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2265"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2268"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:227"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2273"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2275"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2284"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2292"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2299"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2303"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2311"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2323"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2324"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2328"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2341"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2350"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2357"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2359"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2362"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2372"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2374"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2391"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2392"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:24"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:240"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2404"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2416"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2422"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2436"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2441"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2449"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2457"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2464"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2467"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:247"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2471"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2482"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2485"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2497"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2517"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2531"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2532"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2549"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2567"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2571"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2577"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2589"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2590"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2591"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2596"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2602"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2616"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2628"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2637"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2662"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2667"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2683"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2691"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2704"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2724"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2749"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2759"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2768"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2779"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2780"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2785"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:279"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2790"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2801"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2807"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:281"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2811"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2820"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2825"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2829"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2857"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2870"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2871"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:288"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2887"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2889"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2904"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2905"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2908"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2912"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:292"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2921"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2941"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2943"
+    },
+    {
+      "constraints_passed": 3,
+      "constraints_total": 3,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:296"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2969"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:2977"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:2985"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:30"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3001"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:301"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3035"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3041"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3048"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3057"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3069"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3071"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3073"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3081"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3084"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3126"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3130"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3150"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3156"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3166"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3186"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3188"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3191"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3195"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3198"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:322"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3241"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3243"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3263"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3276"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3280"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3287"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3294"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3311"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3315"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3326"
+    },
+    {
+      "constraints_passed": 3,
+      "constraints_total": 3,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3327"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3329"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3335"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3350"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3351"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3362"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3367"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:337"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3371"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3376"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3386"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:340"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3401"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3407"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3409"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3424"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3425"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3428"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:343"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3442"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3453"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3456"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3484"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3505"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3513"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3518"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3534"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3536"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3540"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3549"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3563"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3565"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:357"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3572"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3595"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3608"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3615"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3617"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3619"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3629"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3644"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3653"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3672"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3680"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3690"
+    },
+    {
+      "constraints_passed": 2,
+      "constraints_total": 2,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3691"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 3,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3724"
+    },
+    {
+      "constraints_passed": 1,
+      "constraints_total": 1,
+      "prompt_strict_pass": true,
+      "sample_id": "ifeval:3732"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:374"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3743"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 2,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3748"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3751"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3752"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3753"
+    },
+    {
+      "constraints_passed": 0,
+      "constraints_total": 1,
+      "prompt_strict_pass": false,
+      "sample_id": "ifeval:3757"
+    }
+  ],
+  "prompt_ci95": [
+    28.56,
+    39.19
+  ],
+  "prompt_level_strict_passed": 101,
+  "prompt_level_strict_pct": 33.67,
+  "schema_version": "iter_01.ifeval_strict.v1",
+  "source_samples_file": "bf16_samples.jsonl",
+  "source_samples_sha256": "a0f2c0fc2e8cfd9d3ad14fd96ea9073c1495c26076e1769e3355f3b3b8df542d",
+  "unimplemented_constraints": []
+}

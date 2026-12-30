@@ -1,0 +1,797 @@
+{
+  "generated_at_utc": "2026-12-28T19:17:55.900620+00:00",
+  "model": "c:\\SubToken\\models\\Param2-17B-A2.4B-Thinking-Q4_K_M.gguf",
+  "source_suite": "C:\\SubToken\\evals\\tier_F.jsonl",
+  "n_items": 8837,
+  "elapsed_s": 7.17,
+  "by_lang": {
+    "bn": {
+      "n_prompts": 330,
+      "total_tokens": 31839,
+      "total_words": 14554,
+      "total_chars": 95652,
+      "tokens_per_word": 2.1876,
+      "tokens_per_char": 0.3329,
+      "mean_tokens_per_prompt": 96.48,
+      "tax_vs_en_tpw": 1.466
+    },
+    "bn_roman": {
+      "n_prompts": 30,
+      "total_tokens": 3648,
+      "total_words": 1366,
+      "total_chars": 9031,
+      "tokens_per_word": 2.6706,
+      "tokens_per_char": 0.4039,
+      "mean_tokens_per_prompt": 121.6,
+      "tax_vs_en_tpw": 1.79
+    },
+    "en": {
+      "n_prompts": 3417,
+      "total_tokens": 85749,
+      "total_words": 57470,
+      "total_chars": 327571,
+      "tokens_per_word": 1.4921,
+      "tokens_per_char": 0.2618,
+      "mean_tokens_per_prompt": 25.09,
+      "tax_vs_en_tpw": 1.0
+    },
+    "gu": {
+      "n_prompts": 330,
+      "total_tokens": 33543,
+      "total_words": 15042,
+      "total_chars": 91336,
+      "tokens_per_word": 2.23,
+      "tokens_per_char": 0.3672,
+      "mean_tokens_per_prompt": 101.65,
+      "tax_vs_en_tpw": 1.495
+    },
+    "hi": {
+      "n_prompts": 2330,
+      "total_tokens": 217579,
+      "total_words": 146151,
+      "total_chars": 776250,
+      "tokens_per_word": 1.4887,
+      "tokens_per_char": 0.2803,
+      "mean_tokens_per_prompt": 93.38,
+      "tax_vs_en_tpw": 0.998
+    },
+    "hi_roman": {
+      "n_prompts": 30,
+      "total_tokens": 3497,
+      "total_words": 1568,
+      "total_chars": 8582,
+      "tokens_per_word": 2.2302,
+      "tokens_per_char": 0.4075,
+      "mean_tokens_per_prompt": 116.57,
+      "tax_vs_en_tpw": 1.495
+    },
+    "kn": {
+      "n_prompts": 330,
+      "total_tokens": 33568,
+      "total_words": 12082,
+      "total_chars": 98392,
+      "tokens_per_word": 2.7783,
+      "tokens_per_char": 0.3412,
+      "mean_tokens_per_prompt": 101.72,
+      "tax_vs_en_tpw": 1.862
+    },
+    "kn_roman": {
+      "n_prompts": 30,
+      "total_tokens": 4784,
+      "total_words": 1369,
+      "total_chars": 11347,
+      "tokens_per_word": 3.4945,
+      "tokens_per_char": 0.4216,
+      "mean_tokens_per_prompt": 159.47,
+      "tax_vs_en_tpw": 2.342
+    },
+    "ml": {
+      "n_prompts": 330,
+      "total_tokens": 33939,
+      "total_words": 11561,
+      "total_chars": 103245,
+      "tokens_per_word": 2.9356,
+      "tokens_per_char": 0.3287,
+      "mean_tokens_per_prompt": 102.85,
+      "tax_vs_en_tpw": 1.967
+    },
+    "mr": {
+      "n_prompts": 330,
+      "total_tokens": 29960,
+      "total_words": 13923,
+      "total_chars": 94607,
+      "tokens_per_word": 2.1518,
+      "tokens_per_char": 0.3167,
+      "mean_tokens_per_prompt": 90.79,
+      "tax_vs_en_tpw": 1.442
+    },
+    "or": {
+      "n_prompts": 330,
+      "total_tokens": 32907,
+      "total_words": 13992,
+      "total_chars": 93797,
+      "tokens_per_word": 2.3518,
+      "tokens_per_char": 0.3508,
+      "mean_tokens_per_prompt": 99.72,
+      "tax_vs_en_tpw": 1.576
+    },
+    "pa": {
+      "n_prompts": 330,
+      "total_tokens": 34859,
+      "total_words": 18026,
+      "total_chars": 94966,
+      "tokens_per_word": 1.9338,
+      "tokens_per_char": 0.3671,
+      "mean_tokens_per_prompt": 105.63,
+      "tax_vs_en_tpw": 1.296
+    },
+    "ta": {
+      "n_prompts": 330,
+      "total_tokens": 33010,
+      "total_words": 12555,
+      "total_chars": 107693,
+      "tokens_per_word": 2.6292,
+      "tokens_per_char": 0.3065,
+      "mean_tokens_per_prompt": 100.03,
+      "tax_vs_en_tpw": 1.762
+    },
+    "ta_roman": {
+      "n_prompts": 30,
+      "total_tokens": 4092,
+      "total_words": 1092,
+      "total_chars": 9478,
+      "tokens_per_word": 3.7473,
+      "tokens_per_char": 0.4317,
+      "mean_tokens_per_prompt": 136.4,
+      "tax_vs_en_tpw": 2.511
+    },
+    "te": {
+      "n_prompts": 330,
+      "total_tokens": 32150,
+      "total_words": 12186,
+      "total_chars": 92450,
+      "tokens_per_word": 2.6383,
+      "tokens_per_char": 0.3478,
+      "mean_tokens_per_prompt": 97.42,
+      "tax_vs_en_tpw": 1.768
+    }
+  },
+  "by_task": {
+    "arc_challenge_indic": {
+      "bn": {
+        "n_prompts": 100,
+        "total_tokens": 3789,
+        "total_words": 2091,
+        "total_chars": 13891,
+        "tokens_per_word": 1.8121,
+        "tokens_per_char": 0.2728,
+        "mean_tokens_per_prompt": 37.89,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.327,
+        "tax_vs_ref_mean_tok": 0.943
+      },
+      "gu": {
+        "n_prompts": 100,
+        "total_tokens": 4324,
+        "total_words": 2329,
+        "total_chars": 14630,
+        "tokens_per_word": 1.8566,
+        "tokens_per_char": 0.2956,
+        "mean_tokens_per_prompt": 43.24,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.36,
+        "tax_vs_ref_mean_tok": 1.076
+      },
+      "hi": {
+        "n_prompts": 100,
+        "total_tokens": 4019,
+        "total_words": 2943,
+        "total_chars": 15208,
+        "tokens_per_word": 1.3656,
+        "tokens_per_char": 0.2643,
+        "mean_tokens_per_prompt": 40.19,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      },
+      "kn": {
+        "n_prompts": 100,
+        "total_tokens": 3690,
+        "total_words": 1654,
+        "total_chars": 14210,
+        "tokens_per_word": 2.231,
+        "tokens_per_char": 0.2597,
+        "mean_tokens_per_prompt": 36.9,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.634,
+        "tax_vs_ref_mean_tok": 0.918
+      },
+      "ml": {
+        "n_prompts": 100,
+        "total_tokens": 3977,
+        "total_words": 1652,
+        "total_chars": 15638,
+        "tokens_per_word": 2.4074,
+        "tokens_per_char": 0.2543,
+        "mean_tokens_per_prompt": 39.77,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.763,
+        "tax_vs_ref_mean_tok": 0.99
+      },
+      "mr": {
+        "n_prompts": 100,
+        "total_tokens": 3649,
+        "total_words": 1990,
+        "total_chars": 14540,
+        "tokens_per_word": 1.8337,
+        "tokens_per_char": 0.251,
+        "mean_tokens_per_prompt": 36.49,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.343,
+        "tax_vs_ref_mean_tok": 0.908
+      },
+      "or": {
+        "n_prompts": 100,
+        "total_tokens": 4479,
+        "total_words": 2308,
+        "total_chars": 15747,
+        "tokens_per_word": 1.9406,
+        "tokens_per_char": 0.2844,
+        "mean_tokens_per_prompt": 44.79,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.421,
+        "tax_vs_ref_mean_tok": 1.114
+      },
+      "pa": {
+        "n_prompts": 100,
+        "total_tokens": 4598,
+        "total_words": 2905,
+        "total_chars": 15319,
+        "tokens_per_word": 1.5828,
+        "tokens_per_char": 0.3002,
+        "mean_tokens_per_prompt": 45.98,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.159,
+        "tax_vs_ref_mean_tok": 1.144
+      },
+      "ta": {
+        "n_prompts": 100,
+        "total_tokens": 4062,
+        "total_words": 1822,
+        "total_chars": 16311,
+        "tokens_per_word": 2.2294,
+        "tokens_per_char": 0.249,
+        "mean_tokens_per_prompt": 40.62,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.633,
+        "tax_vs_ref_mean_tok": 1.011
+      },
+      "te": {
+        "n_prompts": 100,
+        "total_tokens": 3749,
+        "total_words": 1774,
+        "total_chars": 13885,
+        "tokens_per_word": 2.1133,
+        "tokens_per_char": 0.27,
+        "mean_tokens_per_prompt": 37.49,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.548,
+        "tax_vs_ref_mean_tok": 0.933
+      }
+    },
+    "gsm8k_indic": {
+      "bn": {
+        "n_prompts": 30,
+        "total_tokens": 2669,
+        "total_words": 1315,
+        "total_chars": 7853,
+        "tokens_per_word": 2.0297,
+        "tokens_per_char": 0.3399,
+        "mean_tokens_per_prompt": 88.97,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.246,
+        "tax_vs_ref_mean_tok": 1.019
+      },
+      "gu": {
+        "n_prompts": 30,
+        "total_tokens": 2587,
+        "total_words": 1240,
+        "total_chars": 6858,
+        "tokens_per_word": 2.0863,
+        "tokens_per_char": 0.3772,
+        "mean_tokens_per_prompt": 86.23,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.28,
+        "tax_vs_ref_mean_tok": 0.987
+      },
+      "hi": {
+        "n_prompts": 30,
+        "total_tokens": 2620,
+        "total_words": 1608,
+        "total_chars": 8060,
+        "tokens_per_word": 1.6294,
+        "tokens_per_char": 0.3251,
+        "mean_tokens_per_prompt": 87.33,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      },
+      "kn": {
+        "n_prompts": 30,
+        "total_tokens": 3153,
+        "total_words": 1166,
+        "total_chars": 8995,
+        "tokens_per_word": 2.7041,
+        "tokens_per_char": 0.3505,
+        "mean_tokens_per_prompt": 105.1,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.66,
+        "tax_vs_ref_mean_tok": 1.203
+      },
+      "ml": {
+        "n_prompts": 30,
+        "total_tokens": 2704,
+        "total_words": 1023,
+        "total_chars": 8313,
+        "tokens_per_word": 2.6432,
+        "tokens_per_char": 0.3253,
+        "mean_tokens_per_prompt": 90.13,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.622,
+        "tax_vs_ref_mean_tok": 1.032
+      },
+      "mr": {
+        "n_prompts": 30,
+        "total_tokens": 2506,
+        "total_words": 1236,
+        "total_chars": 7988,
+        "tokens_per_word": 2.0275,
+        "tokens_per_char": 0.3137,
+        "mean_tokens_per_prompt": 83.53,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.244,
+        "tax_vs_ref_mean_tok": 0.956
+      },
+      "or": {
+        "n_prompts": 30,
+        "total_tokens": 2770,
+        "total_words": 1264,
+        "total_chars": 7883,
+        "tokens_per_word": 2.1915,
+        "tokens_per_char": 0.3514,
+        "mean_tokens_per_prompt": 92.33,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.345,
+        "tax_vs_ref_mean_tok": 1.057
+      },
+      "pa": {
+        "n_prompts": 30,
+        "total_tokens": 2536,
+        "total_words": 1352,
+        "total_chars": 6791,
+        "tokens_per_word": 1.8757,
+        "tokens_per_char": 0.3734,
+        "mean_tokens_per_prompt": 84.53,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.151,
+        "tax_vs_ref_mean_tok": 0.968
+      },
+      "ta": {
+        "n_prompts": 30,
+        "total_tokens": 2689,
+        "total_words": 1057,
+        "total_chars": 8777,
+        "tokens_per_word": 2.544,
+        "tokens_per_char": 0.3064,
+        "mean_tokens_per_prompt": 89.63,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.561,
+        "tax_vs_ref_mean_tok": 1.026
+      },
+      "te": {
+        "n_prompts": 30,
+        "total_tokens": 2856,
+        "total_words": 1154,
+        "total_chars": 8263,
+        "tokens_per_word": 2.4749,
+        "tokens_per_char": 0.3456,
+        "mean_tokens_per_prompt": 95.2,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.519,
+        "tax_vs_ref_mean_tok": 1.09
+      }
+    },
+    "gsm8k_indic_roman": {
+      "bn_roman": {
+        "n_prompts": 30,
+        "total_tokens": 3648,
+        "total_words": 1366,
+        "total_chars": 9031,
+        "tokens_per_word": 2.6706,
+        "tokens_per_char": 0.4039,
+        "mean_tokens_per_prompt": 121.6,
+        "ref_lang": null,
+        "tax_vs_ref_tpw": null,
+        "tax_vs_ref_mean_tok": null
+      },
+      "hi_roman": {
+        "n_prompts": 30,
+        "total_tokens": 3497,
+        "total_words": 1568,
+        "total_chars": 8582,
+        "tokens_per_word": 2.2302,
+        "tokens_per_char": 0.4075,
+        "mean_tokens_per_prompt": 116.57,
+        "ref_lang": null,
+        "tax_vs_ref_tpw": null,
+        "tax_vs_ref_mean_tok": null
+      },
+      "kn_roman": {
+        "n_prompts": 30,
+        "total_tokens": 4784,
+        "total_words": 1369,
+        "total_chars": 11347,
+        "tokens_per_word": 3.4945,
+        "tokens_per_char": 0.4216,
+        "mean_tokens_per_prompt": 159.47,
+        "ref_lang": null,
+        "tax_vs_ref_tpw": null,
+        "tax_vs_ref_mean_tok": null
+      },
+      "ta_roman": {
+        "n_prompts": 30,
+        "total_tokens": 4092,
+        "total_words": 1092,
+        "total_chars": 9478,
+        "tokens_per_word": 3.7473,
+        "tokens_per_char": 0.4317,
+        "mean_tokens_per_prompt": 136.4,
+        "ref_lang": null,
+        "tax_vs_ref_tpw": null,
+        "tax_vs_ref_mean_tok": null
+      }
+    },
+    "hellaswag_hi": {
+      "hi": {
+        "n_prompts": 1000,
+        "total_tokens": 58695,
+        "total_words": 40810,
+        "total_chars": 227149,
+        "tokens_per_word": 1.4383,
+        "tokens_per_char": 0.2584,
+        "mean_tokens_per_prompt": 58.7,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "ifeval": {
+      "en": {
+        "n_prompts": 300,
+        "total_tokens": 14906,
+        "total_words": 10794,
+        "total_chars": 61437,
+        "tokens_per_word": 1.381,
+        "tokens_per_char": 0.2426,
+        "mean_tokens_per_prompt": 49.69,
+        "ref_lang": "en",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "indic_boolq": {
+      "bn": {
+        "n_prompts": 100,
+        "total_tokens": 19438,
+        "total_words": 8786,
+        "total_chars": 59232,
+        "tokens_per_word": 2.2124,
+        "tokens_per_char": 0.3282,
+        "mean_tokens_per_prompt": 194.38,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.394,
+        "tax_vs_ref_mean_tok": 1.15
+      },
+      "gu": {
+        "n_prompts": 100,
+        "total_tokens": 19797,
+        "total_words": 8887,
+        "total_chars": 54484,
+        "tokens_per_word": 2.2276,
+        "tokens_per_char": 0.3634,
+        "mean_tokens_per_prompt": 197.97,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.404,
+        "tax_vs_ref_mean_tok": 1.172
+      },
+      "hi": {
+        "n_prompts": 100,
+        "total_tokens": 16897,
+        "total_words": 10650,
+        "total_chars": 56635,
+        "tokens_per_word": 1.5866,
+        "tokens_per_char": 0.2983,
+        "mean_tokens_per_prompt": 168.97,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      },
+      "kn": {
+        "n_prompts": 100,
+        "total_tokens": 19786,
+        "total_words": 6941,
+        "total_chars": 59386,
+        "tokens_per_word": 2.8506,
+        "tokens_per_char": 0.3332,
+        "mean_tokens_per_prompt": 197.86,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.797,
+        "tax_vs_ref_mean_tok": 1.171
+      },
+      "ml": {
+        "n_prompts": 100,
+        "total_tokens": 20232,
+        "total_words": 6694,
+        "total_chars": 63189,
+        "tokens_per_word": 3.0224,
+        "tokens_per_char": 0.3202,
+        "mean_tokens_per_prompt": 202.32,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.905,
+        "tax_vs_ref_mean_tok": 1.197
+      },
+      "mr": {
+        "n_prompts": 100,
+        "total_tokens": 17886,
+        "total_words": 8219,
+        "total_chars": 56533,
+        "tokens_per_word": 2.1762,
+        "tokens_per_char": 0.3164,
+        "mean_tokens_per_prompt": 178.86,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.372,
+        "tax_vs_ref_mean_tok": 1.059
+      },
+      "or": {
+        "n_prompts": 100,
+        "total_tokens": 19335,
+        "total_words": 7991,
+        "total_chars": 55699,
+        "tokens_per_word": 2.4196,
+        "tokens_per_char": 0.3471,
+        "mean_tokens_per_prompt": 193.35,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.525,
+        "tax_vs_ref_mean_tok": 1.144
+      },
+      "pa": {
+        "n_prompts": 100,
+        "total_tokens": 20843,
+        "total_words": 10914,
+        "total_chars": 57820,
+        "tokens_per_word": 1.9097,
+        "tokens_per_char": 0.3605,
+        "mean_tokens_per_prompt": 208.43,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.204,
+        "tax_vs_ref_mean_tok": 1.234
+      },
+      "ta": {
+        "n_prompts": 100,
+        "total_tokens": 19207,
+        "total_words": 7294,
+        "total_chars": 65491,
+        "tokens_per_word": 2.6333,
+        "tokens_per_char": 0.2933,
+        "mean_tokens_per_prompt": 192.07,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.66,
+        "tax_vs_ref_mean_tok": 1.137
+      },
+      "te": {
+        "n_prompts": 100,
+        "total_tokens": 18542,
+        "total_words": 6907,
+        "total_chars": 54223,
+        "tokens_per_word": 2.6845,
+        "tokens_per_char": 0.342,
+        "mean_tokens_per_prompt": 185.42,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.692,
+        "tax_vs_ref_mean_tok": 1.097
+      }
+    },
+    "mmlu_hi": {
+      "hi": {
+        "n_prompts": 1000,
+        "total_tokens": 129726,
+        "total_words": 87376,
+        "total_chars": 454369,
+        "tokens_per_word": 1.4847,
+        "tokens_per_char": 0.2855,
+        "mean_tokens_per_prompt": 129.73,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "sanskriti": {
+      "en": {
+        "n_prompts": 1000,
+        "total_tokens": 22211,
+        "total_words": 13030,
+        "total_chars": 86371,
+        "tokens_per_word": 1.7046,
+        "tokens_per_char": 0.2572,
+        "mean_tokens_per_prompt": 22.21,
+        "ref_lang": "en",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "triviaqa_en": {
+      "en": {
+        "n_prompts": 300,
+        "total_tokens": 7023,
+        "total_words": 4185,
+        "total_chars": 25782,
+        "tokens_per_word": 1.6781,
+        "tokens_per_char": 0.2724,
+        "mean_tokens_per_prompt": 23.41,
+        "ref_lang": "en",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "triviaqa_indic_mcq": {
+      "bn": {
+        "n_prompts": 100,
+        "total_tokens": 5943,
+        "total_words": 2362,
+        "total_chars": 14676,
+        "tokens_per_word": 2.5161,
+        "tokens_per_char": 0.4049,
+        "mean_tokens_per_prompt": 59.43,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.237,
+        "tax_vs_ref_mean_tok": 1.057
+      },
+      "gu": {
+        "n_prompts": 100,
+        "total_tokens": 6835,
+        "total_words": 2586,
+        "total_chars": 15364,
+        "tokens_per_word": 2.6431,
+        "tokens_per_char": 0.4449,
+        "mean_tokens_per_prompt": 68.35,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.299,
+        "tax_vs_ref_mean_tok": 1.216
+      },
+      "hi": {
+        "n_prompts": 100,
+        "total_tokens": 5622,
+        "total_words": 2764,
+        "total_chars": 14829,
+        "tokens_per_word": 2.034,
+        "tokens_per_char": 0.3791,
+        "mean_tokens_per_prompt": 56.22,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      },
+      "kn": {
+        "n_prompts": 100,
+        "total_tokens": 6939,
+        "total_words": 2321,
+        "total_chars": 15801,
+        "tokens_per_word": 2.9897,
+        "tokens_per_char": 0.4391,
+        "mean_tokens_per_prompt": 69.39,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.47,
+        "tax_vs_ref_mean_tok": 1.234
+      },
+      "ml": {
+        "n_prompts": 100,
+        "total_tokens": 7026,
+        "total_words": 2192,
+        "total_chars": 16105,
+        "tokens_per_word": 3.2053,
+        "tokens_per_char": 0.4363,
+        "mean_tokens_per_prompt": 70.26,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.576,
+        "tax_vs_ref_mean_tok": 1.25
+      },
+      "mr": {
+        "n_prompts": 100,
+        "total_tokens": 5919,
+        "total_words": 2478,
+        "total_chars": 15546,
+        "tokens_per_word": 2.3886,
+        "tokens_per_char": 0.3807,
+        "mean_tokens_per_prompt": 59.19,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.174,
+        "tax_vs_ref_mean_tok": 1.053
+      },
+      "or": {
+        "n_prompts": 100,
+        "total_tokens": 6323,
+        "total_words": 2429,
+        "total_chars": 14468,
+        "tokens_per_word": 2.6031,
+        "tokens_per_char": 0.437,
+        "mean_tokens_per_prompt": 63.23,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.28,
+        "tax_vs_ref_mean_tok": 1.125
+      },
+      "pa": {
+        "n_prompts": 100,
+        "total_tokens": 6882,
+        "total_words": 2855,
+        "total_chars": 15036,
+        "tokens_per_word": 2.4105,
+        "tokens_per_char": 0.4577,
+        "mean_tokens_per_prompt": 68.82,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.185,
+        "tax_vs_ref_mean_tok": 1.224
+      },
+      "ta": {
+        "n_prompts": 100,
+        "total_tokens": 7052,
+        "total_words": 2382,
+        "total_chars": 17114,
+        "tokens_per_word": 2.9605,
+        "tokens_per_char": 0.4121,
+        "mean_tokens_per_prompt": 70.52,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.456,
+        "tax_vs_ref_mean_tok": 1.254
+      },
+      "te": {
+        "n_prompts": 100,
+        "total_tokens": 7003,
+        "total_words": 2351,
+        "total_chars": 16079,
+        "tokens_per_word": 2.9787,
+        "tokens_per_char": 0.4355,
+        "mean_tokens_per_prompt": 70.03,
+        "ref_lang": "hi",
+        "tax_vs_ref_tpw": 1.464,
+        "tax_vs_ref_mean_tok": 1.246
+      }
+    },
+    "truthfulqa_mc1": {
+      "en": {
+        "n_prompts": 817,
+        "total_tokens": 15366,
+        "total_words": 10326,
+        "total_chars": 53229,
+        "tokens_per_word": 1.4881,
+        "tokens_per_char": 0.2887,
+        "mean_tokens_per_prompt": 18.81,
+        "ref_lang": "en",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    },
+    "winogrande": {
+      "en": {
+        "n_prompts": 1000,
+        "total_tokens": 26243,
+        "total_words": 19135,
+        "total_chars": 100752,
+        "tokens_per_word": 1.3715,
+        "tokens_per_char": 0.2605,
+        "mean_tokens_per_prompt": 26.24,
+        "ref_lang": "en",
+        "tax_vs_ref_tpw": 1.0,
+        "tax_vs_ref_mean_tok": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "llama_cpp_commit": "b20d25c0039729d5377509de1e1cd3fb6fe7e910",
+  "requantize_ban_enforced": true,
+  "hardware_tier_ladder": {
+    "6GB_VRAM_laptop": {
+      "flags": "-ngl 99 -ncmoe 12 -ctk q4_0 -ctv q4_0 -fa on -lm auto",
+      "ctx_budget": "4K-8K"
+    },
+    "12GB_VRAM_desktop": {
+      "flags": "-ngl 99 -ncmoe 0 -ctk q4_0 -ctv q4_0 -fa on -lm auto",
+      "ctx_budget": "16K-32K"
+    },
+    "24GB_L4_server": {
+      "flags": "-ngl 99 -ncmoe 0 -ctk q4_0 -ctv q4_0 -fa on -lm auto",
+      "ctx_budget": "32K"
+    }
+  },
+  "models": {
+    "S1_9.0gib": {
+      "gib": 8.997,
+      "kld": {
+        "mean_kld": 0.032914,
+        "max_kld": 1.591086,
+        "p999_kld": 1.037919,
+        "p99_kld": 0.328856,
+        "median_kld": 0.009772,
+        "ppl_q": 5.267755,
+        "ppl_base": 5.187498,
+        "same_top_p": 92.328,
+        "model": "S1_9.0gib",
+        "gib": 8.997,
+        "sha256": "6af257fee7ffcd976b67f29ce157dd4af4dcb69bc6d1acb8fc1e7c5beee38551",
+        "kld_4k": 0.02792,
+        "kld_8k_phase1": 0.04557,
+        "kld_16k": 0.03291,
+        "heldout_en_mean_kld": 0.026087,
+        "heldout_en_p99_kld": 0.290396,
+        "heldout_en_same_top_p": 94.608,
+        "gate": "WATCH",
+        "pp512_tps": 4782.5,
+        "tg128_tps": 118.83,
+        "avg_power_w": 47.91
+      },
+      "regimes_and_ece": {
+        "ece_10bin": 0.1792,
+        "s1_non_think_acc_pct": 49.94,
+        "s2_think_acc_pct": 53.81,
+        "s2_all_math_mean_think_tok": 295.5,
+        "s2_gsm8k_indic_mean_think_tok": 302.5,
+        "s2_think_inflation_vs_q4": 0.991,
+        "s2_think_baseline_note": "Q4_K_M_clean tier_P gsm8k_indic = 305.1 tok",
+        "s2_trunc_512_count": 82
+      },
+      "arc_challenge_indic_pct": 45.8,
+      "gate_checks": {
+        "kld_8k_le_0.08": true,
+        "p99_kld_le_1.0": true,
+        "arc_indic_ge_48.0": false
+      },
+      "admission_pass": false
+    }
+  }
+}

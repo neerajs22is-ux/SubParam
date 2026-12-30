@@ -1,0 +1,180 @@
+{
+  "layer_buckets": {
+    "L_HIGH": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "L_MID": [
+      7,
+      8,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "L_LOW": [
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      20
+    ]
+  },
+  "cold_per_layer": [
+    0,
+    3,
+    5,
+    3,
+    6,
+    5,
+    10,
+    9,
+    13,
+    14,
+    17,
+    14,
+    11,
+    12,
+    8,
+    12,
+    9,
+    18,
+    14,
+    19
+  ],
+  "validations": [
+    {
+      "recipe": "P1_conservative.txt",
+      "base_type": "Q4_K_M",
+      "returncode": 0,
+      "summary_lines": [
+        "[ 287/ 292] blk.20.ffn_gate_exps.weight          - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 110.00 MiB (q3_K)",
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 110.00 MiB (q3_K)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  9380.71 MiB ( 4.5190 BPW)"
+      ],
+      "tail": [
+        "[ 283/ 292] blk.20.attn_qkv.weight               - [  2048,   3072,      1,      1], type =   q6_K, size = 4.92 MiB -> 4.12 MiB (q5_K)",
+        "[ 284/ 292] blk.20.exp_probs_b.bias              - [    64,      1,      1,      1], type =    f32, size = 0.00 MiB",
+        "[ 285/ 292] blk.20.ffn_down_exps.weight          - [  2048,   2048,     64,      1], type =   q6_K, size = 210.00 MiB -> 110.00 MiB (q3_K)",
+        "[ 286/ 292] blk.20.ffn_down_shexp.weight         - [  4096,   2048,      1,      1], type =   q6_K, size = 6.56 MiB -> 5.50 MiB (q5_K)",
+        "[ 287/ 292] blk.20.ffn_gate_exps.weight          - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 110.00 MiB (q3_K)",
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 110.00 MiB (q3_K)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  9380.71 MiB ( 4.5190 BPW)"
+      ]
+    },
+    {
+      "recipe": "P2_balanced.txt",
+      "base_type": "Q3_K_M",
+      "returncode": 0,
+      "summary_lines": [
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 82.00 MiB (iq2_s)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  7502.71 MiB ( 3.6143 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ],
+      "tail": [
+        "[ 284/ 292] blk.20.exp_probs_b.bias              - [    64,      1,      1,      1], type =    f32, size = 0.00 MiB",
+        "[ 285/ 292] blk.20.ffn_down_exps.weight          - [  2048,   2048,     64,      1], type =   q6_K, size = 210.00 MiB -> 82.00 MiB (iq2_s)",
+        "[ 286/ 292] blk.20.ffn_down_shexp.weight         - [  4096,   2048,      1,      1], type =   q6_K, size = 6.56 MiB -> 5.50 MiB (q5_K)",
+        "[ 287/ 292] blk.20.ffn_gate_exps.weight          - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 82.00 MiB (iq2_s)",
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 82.00 MiB (iq2_s)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  7502.71 MiB ( 3.6143 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ]
+    },
+    {
+      "recipe": "P3_aggressive_8gb.txt",
+      "base_type": "IQ3_XS",
+      "returncode": 0,
+      "summary_lines": [
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 74.00 MiB (iq2_xs)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  7022.60 MiB ( 3.3830 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ],
+      "tail": [
+        "[ 284/ 292] blk.20.exp_probs_b.bias              - [    64,      1,      1,      1], type =    f32, size = 0.00 MiB",
+        "[ 285/ 292] blk.20.ffn_down_exps.weight          - [  2048,   2048,     64,      1], type =   q6_K, size = 210.00 MiB -> 74.00 MiB (iq2_xs)",
+        "[ 286/ 292] blk.20.ffn_down_shexp.weight         - [  4096,   2048,      1,      1], type =   q6_K, size = 6.56 MiB -> 5.50 MiB (q5_K)",
+        "[ 287/ 292] blk.20.ffn_gate_exps.weight          - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 74.00 MiB (iq2_xs)",
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 74.00 MiB (iq2_xs)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  7022.60 MiB ( 3.3830 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ]
+    },
+    {
+      "recipe": "P4_ultra_edge.txt",
+      "base_type": "IQ2_M",
+      "returncode": 0,
+      "summary_lines": [
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 66.00 MiB (iq2_xxs)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  5683.85 MiB ( 2.7381 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ],
+      "tail": [
+        "[ 284/ 292] blk.20.exp_probs_b.bias              - [    64,      1,      1,      1], type =    f32, size = 0.00 MiB",
+        "[ 285/ 292] blk.20.ffn_down_exps.weight          - [  2048,   2048,     64,      1], type =   q6_K, size = 210.00 MiB -> 66.00 MiB (iq2_xxs)",
+        "[ 286/ 292] blk.20.ffn_down_shexp.weight         - [  4096,   2048,      1,      1], type =   q6_K, size = 6.56 MiB -> 5.50 MiB (q5_K)",
+        "[ 287/ 292] blk.20.ffn_gate_exps.weight          - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 66.00 MiB (iq2_xxs)",
+        "[ 288/ 292] blk.20.ffn_gate_inp.weight           - [  2048,     64,      1,      1], type =    f32, size = 0.50 MiB",
+        "[ 289/ 292] blk.20.ffn_gate_shexp.weight         - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "[ 290/ 292] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB",
+        "[ 291/ 292] blk.20.ffn_up_exps.weight            - [  2048,   2048,     64,      1], type =   q4_K, size = 144.00 MiB -> 66.00 MiB (iq2_xxs)",
+        "[ 292/ 292] blk.20.ffn_up_shexp.weight           - [  2048,   4096,      1,      1], type =   q4_K, size = 4.50 MiB -> 5.50 MiB (q5_K)",
+        "llama_model_quantize_impl: model size  = 10047.23 MiB ( 4.8401 BPW)",
+        "llama_model_quantize_impl: quant size  =  5683.85 MiB ( 2.7381 BPW)",
+        "llama_model_quantize_impl: WARNING: dry run completed successfully, but actually completing this quantization will require an imatrix!"
+      ]
+    }
+  ],
+  "en_imatrix_manifest": {
+    "schema_version": "iter_02.en_imatrix_manifest.v1",
+    "seed": 42,
+    "matched_indic_blocks": 580,
+    "corpus_file": "en_imatrix_corpus.txt",
+    "corpus_sha256": "07c4a9447d81800ce459be494da3b514dcffdaa455b1a7097691a2a83c31551b",
+    "total_blocks": 580,
+    "total_bytes": 490434,
+    "total_words": 69908
+  }
+}

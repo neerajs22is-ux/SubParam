@@ -1,0 +1,6 @@
+{
+  "file": "/content/bf16_param2.gguf",
+  "bytes": 34840301440,
+  "sha256": "179ee23dbbc809be25a8c14bc9e3caa2ccdfbdb5ce8c5645cb9f01ec157acf8c",
+  "llama_cpp_sha": "b20d25c0039729d5377509de1e1cd3fb6fe7e910"
+}

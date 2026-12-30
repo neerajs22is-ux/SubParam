@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415">
+<rect width="800" height="415" rx="12" fill="#FAF8F5" stroke="#E5DFD5" stroke-width="1.2"/>
+<text x="32" y="34" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Inside Param2: The Front-Loaded Sensitivity Law (blk.1–20)</text>
+<text x="32" y="54" fill="#57534E" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Exact 60 routed-expert tensor types from quant_manifest_gate1.json · Measured --dkl-probe vs. heuristic estimate</text>
+<text x="107.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">1</text>
+<text x="140.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">2</text>
+<text x="173.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">3</text>
+<text x="206.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">4</text>
+<text x="239.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">5</text>
+<text x="272.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">6</text>
+<text x="305.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">7</text>
+<text x="338.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">8</text>
+<text x="371.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">9</text>
+<text x="404.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">10</text>
+<text x="437.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">11</text>
+<text x="470.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">12</text>
+<text x="503.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">13</text>
+<text x="536.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">14</text>
+<text x="569.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">15</text>
+<text x="602.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">16</text>
+<text x="635.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">17</text>
+<text x="668.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">18</text>
+<text x="701.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">19</text>
+<text x="734.0" y="80" text-anchor="middle" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">20</text>
+<text x="82" y="80" text-anchor="end" fill="#57534E" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600">MoE Layer</text>
+<text x="92" y="104" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700">SubParam-9G-dKL (9.00 GiB · Flagship)</text>
+<text x="749" y="104" text-anchor="end" fill="#2E7D5B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">8K KLD 0.0456 (WATCH)</text>
+<text x="82" y="124" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">gate</text>
+<rect x="92" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="224" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="422" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="455" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="488" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="554" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="620" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="112" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="719" y="112" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="82" y="143" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">up</text>
+<rect x="92" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="224" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="422" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="455" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="488" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="554" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="620" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="719" y="131" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="82" y="162" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">down</text>
+<rect x="92" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="150" width="30" height="16" rx="3" fill="#D97706" stroke="#92400E" stroke-width="0.9"/>
+<rect x="224" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="422" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="455" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="488" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="554" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="620" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="719" y="150" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="92" y="207" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700">S2 Measured (8.20 GiB · Protects blk.1–9)</text>
+<text x="749" y="207" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">8K KLD 0.0756 (WATCH)</text>
+<text x="82" y="227" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">gate</text>
+<rect x="92" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="224" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="215" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="422" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="455" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="488" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="521" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="554" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="587" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="620" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="653" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="686" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="719" y="215" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<text x="82" y="246" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">up</text>
+<rect x="92" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="224" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="234" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="422" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="455" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="488" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="521" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="554" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="587" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="620" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="653" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="686" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="719" y="234" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<text x="82" y="265" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">down</text>
+<rect x="92" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="125" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="191" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="224" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="257" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="323" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="356" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="389" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="422" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="455" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="488" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="521" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="554" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="620" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="653" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="686" y="253" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="719" y="253" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="92" y="310" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700">S2 Estimated Control (8.20 GiB · Inverted!)</text>
+<text x="749" y="310" text-anchor="end" fill="#C2410C" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">8K KLD 0.0804 (KL_CLIFF)</text>
+<text x="82" y="330" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">gate</text>
+<rect x="92" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="125" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="158" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="191" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="224" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="257" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="290" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="323" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="356" y="318" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="389" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="422" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="455" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="488" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="554" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="620" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="719" y="318" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="82" y="349" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">up</text>
+<rect x="92" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="125" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="158" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="191" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="224" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="257" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="290" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="323" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="356" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="389" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="422" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="455" y="337" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="488" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="554" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="620" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="719" y="337" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="82" y="368" text-anchor="end" fill="#57534E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">down</text>
+<rect x="92" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="125" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="158" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="191" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="224" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="257" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="290" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="323" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="356" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="389" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="422" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="455" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="488" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="521" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="554" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="587" y="356" width="30" height="16" rx="3" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<rect x="620" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="653" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="686" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="719" y="356" width="30" height="16" rx="3" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<rect x="32" y="381" width="14" height="12" rx="2.5" fill="#D97706" stroke="#92400E" stroke-width="0.9"/>
+<text x="52" y="391" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600">Q5_K (blk.4.down peak)</text>
+<rect x="205" y="381" width="14" height="12" rx="2.5" fill="#2E7D5B" stroke="#1E563E" stroke-width="0.9"/>
+<text x="225" y="391" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600">IQ4_XS (protected)</text>
+<rect x="362" y="381" width="14" height="12" rx="2.5" fill="#E6D5B8" stroke="#B45309" stroke-width="0.9"/>
+<text x="382" y="391" fill="#1C1917" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600">IQ3_S (compressed)</text>
+<text x="772" y="391" text-anchor="end" fill="#78716C" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">107 non-expert anchors pinned to Q6_K · routers FP32</text>
+</svg>
