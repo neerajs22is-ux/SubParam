@@ -606,3 +606,11 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
 - **Live Hugging Face Repo:** `https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF` (Public, Apache 2.0, commit `4505b4f`).
 - **Uploaded & verified (10/10 files on `main`):** `README.md` (full Model Card), `subparam_hero_banner.svg`, `param2_layer_heatmap.svg`, `frontier_size_vs_kld.svg`, `energy_per_correct.svg`, `indic_token_tax.svg`, `param2_chat_template.jinja`, `LICENSE`, `NOTICE`, and `ATTRIBUTION_AUDIT.md`.
 - **Remaining v1 step:** Run `colab/SubToken_HF_Upload_CPU.ipynb` (free CPU, `0` Colab units) to upload the two large GGUF binaries (`SubParam-9G-dKL.gguf` `9.00 GiB` + `SubParam-Max-9.8G.gguf` `9.82 GiB`) directly from Google Drive.
+
+
+## 2026-12-30 — v1 (`SubParam`) 100% Shipped & Bit-Exact Verified Live
+- **Live Hugging Face API check (`https://huggingface.co/api/models/SubToken/SubParam-17B-A2.4B-GGUF/tree/main`):**
+  - `SubParam-9G-dKL.gguf`: **`8.997 GiB`**, LFS SHA-256 **`6af257fee7ff...`** (bit-exact match to `MODEL_CARD.md` & `quant_manifest_gate1.json`).
+  - `SubParam-Max-9.8G.gguf`: **`9.82 GiB`**, LFS SHA-256 **`5f39916a6e73...`**.
+  - All 10 release assets (`README.md`, 5 SVGs, `param2_chat_template.jinja`, `LICENSE`, `NOTICE`, `ATTRIBUTION_AUDIT.md`) confirmed live.
+- **Live GitHub (`https://github.com/neerajs22is-ux/SubParam`):** Release `v1.0.0` live; GitHub Actions `CI` (`52724602286`) `completed · success` (`16s`).

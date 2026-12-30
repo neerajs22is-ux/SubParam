@@ -1,7 +1,7 @@
 # Progress
 
 **Updated:** 2026-12-30
-**Phase:** **v1 (`SubParam`: `SubParam-9G-dKL` + `SubParam-Max`) LIVE ON BOTH GITHUB (`https://github.com/neerajs22is-ux/SubParam`, `v1.0.0`) AND HUGGING FACE (`https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF`, commit `4505b4f`: Model Card + 5 SVGs + template + LICENSE + NOTICE + Attribution Audit).** Only remaining v1 action: run 1-cell FREE CPU Colab uploader (`colab/SubToken_HF_Upload_CPU.ipynb`, `0` units) to push the 2 GGUF weight files (`18.82 GiB`) straight from Google Drive. **Next: v2 `SubPatram-1.5-7B` (`bharatgenai/Patram1.5-7B`).**
+**Phase:** **v1 (`SubParam`: `SubParam-9G-dKL` + `SubParam-Max`) 100% SHIPPED & VERIFIED LIVE!** GitHub: `https://github.com/neerajs22is-ux/SubParam` (`v1.0.0`, CI green) · Hugging Face: `https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF` (12/12 files live, LFS SHA-256 bit-exact verified). **Ready for v2: `SubPatram-1.5-7B` (`bharatgenai/Patram1.5-7B`, `~346+` Colab units remaining).**
 **Health:** Upstream Integrity Gate live (`AGENTS.md`, `scripts/audit_upstream_ground_truth.py`, `results/upstream_ground_truth.json`, `release/ATTRIBUTION_AUDIT.md`); 4 unified warm-editorial SVGs (`param2_layer_heatmap.svg`, `indic_token_tax.svg`, `frontier_size_vs_kld.svg`, `energy_per_correct.svg`) visually verified via headless Chrome (zero overlaps); `ruff: PASS`, `14/14 unittest: PASS`, `AUDIT_BAD_HITS: 0`. `0 active Colab sessions`, `0/hr`, **`~346+` Colab units left** for **`Patram1.5-7B`**.
 - **Launch research & 377-item empirical corpus (2026-12-30):** Saved `docs/research/2026-12-30-launch-channels-and-corpus.md` (`117` HN, `122` Dev.to, `103` HF, `35` GitHub real records + tiered matrix of 25+ subreddits, 7 Discords, newsletters & aggregators). Key signal: existing `Param2` GGUFs have `0` likes combined; `Patram1.5-7B` already has `16,967` dl / `73` likes.
 - **Pattern analysis & copy-edited post pack (2026-12-30):** Saved `release/PLATFORM_LAUNCH_POSTS.md` (16 tailored posts: LinkedIn `4/4 PASS`, HN, `r/LocalLLaMA`, `r/LocalLLM`/`r/ollama`/`r/OpenWebUI`, `r/IndiaAI`/`r/AI_India`, `r/developersIndia`, `r/MachineLearning`, `r/nvidia`/`r/GamingLaptops`, `r/indianstartups`, `r/LanguageTechnology`/`r/NLP`, `r/Btechtards`/`r/IndiaTech`, X 5-tweet thread, Dev.to blueprint, Discord drop, GitHub description, newsletter pitch).
@@ -61,8 +61,8 @@
 - `triviaqa_en` truncated at 48 tokens because of `# Understanding the request` prose; re-score on L4 only if needed for apples-to-apples comparisons.
 
 ## Next
-1. **Push the 2 GGUF weight files from Google Drive to HF (`SubToken/SubParam-17B-A2.4B-GGUF`):** Run `colab/SubToken_HF_Upload_CPU.ipynb` on a **FREE CPU** Colab runtime (`0` GPU units) to upload `SubParam-9G-dKL.gguf` (`9.00 GiB`) + `SubParam-Max-9.8G.gguf` (`9.82 GiB`) straight from Google Drive (Model Card + 5 SVGs + LICENSE + NOTICE + template are already live at commit `4505b4f`).
-2. **Launch v2 (`SubToken-Patram1.5-7B`):** Start `bharatgenai/Patram1.5-7B` (OCR 3.0 + SigLIP2 + Olmo-3-7B, Path A + Path B approved in `PLAN.md`) using saved `~346+` Colab units.
+1. **Launch v2 (`SubPatram-1.5-7B`):** Start `bharatgenai/Patram1.5-7B` (OCR 3.0 + SigLIP2 + Olmo-3-7B, Path A + Path B approved in `PLAN.md`) using saved `~346+` Colab units.
+2. *(Optional)* Post SubParam v1 announcement using `release/LAUNCH_POST_DRAFT.md` (LinkedIn / X / BharatGen HF Community Discussion).
 
 ## Runnable Commands
 - Run idempotent `iter_01` pipeline: `python scripts/iter_01_pipeline.py`
