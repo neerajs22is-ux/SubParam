@@ -590,3 +590,19 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
 - **Skill used:** `high-end-visual-design` (Editorial Luxury + Editorial Split + Double-Bezel architecture).
 - **Redesigned `release/subparam_hero_banner.svg`:** Replaced dark neon SaaS banner with a warm archival parchment (`#FDFBF7`) Double-Bezel monograph plate (`#EFEAE0` outer shell, subtle fractal paper grain, editorial serif `SubParam by SubToken`, 3 hairline Swiss metrics, and a recessed `FIG. 01 · LAYER SENSITIVITY` `blk.1-20` specimen). Visually verified via headless Chrome (`hero_banner_v3.png`, zero overlaps).
 - **Benchmarked top 8 AI GitHub repos (`unsloth`, `llama.cpp`, `vllm`, `nanoGPT`, `ollama`, `Kimi-K2`, `transformers`)** and tightened GitHub About to 145 chars: `Run BharatGen's 17B Param2 MoE in 9.00 GiB on laptops and single GPUs. dKL-probed GGUFs, 22-language evals, and live power telemetry by SubToken.`
+
+
+## 2026-12-30 — Launch Copy Tightening & Findings-First Hierarchy
+- **Goal:** Apply user feedback across all launch posts: lead with punchy `"I compressed and benchmarked BharatGen's Param2 down to 9.00 GiB across 29,296 logged rows."` opener, tighten LinkedIn for faster mobile scanning, and place headline stats + findings strictly above downloads/links across `r/LocalLLaMA` and sibling posts.
+- **Files updated:** `release/PLATFORM_LAUNCH_POSTS.md`, `release/LAUNCH_POST_DRAFT.md`, `CHANGELOG.md`.
+
+
+## 2026-12-30 — Added README Comparison Tables & Distinct Visual Pairing Map
+- **Goal:** Give readers instant side-by-side comparisons and distinct chart pairings per platform using verified tables from `README.md` (audited against `ATTRIBUTION_AUDIT.md`).
+- **Files updated:** `release/PLATFORM_LAUNCH_POSTS.md` (Visual & Comparison-Table Pairing Map, 5-slide LinkedIn PDF carousel option, Baseline Comparison table in `r/LocalLLaMA`, Template Fix table in `r/LocalLLM`/`r/ollama`/`r/OpenWebUI`, Indic Script Cost table in `r/IndiaAI`/`r/AI_India`), `CHANGELOG.md`.
+
+
+## 2026-12-30 — Published `SubToken/SubParam-17B-A2.4B-GGUF` Live on Hugging Face
+- **Live Hugging Face Repo:** `https://huggingface.co/SubToken/SubParam-17B-A2.4B-GGUF` (Public, Apache 2.0, commit `4505b4f`).
+- **Uploaded & verified (10/10 files on `main`):** `README.md` (full Model Card), `subparam_hero_banner.svg`, `param2_layer_heatmap.svg`, `frontier_size_vs_kld.svg`, `energy_per_correct.svg`, `indic_token_tax.svg`, `param2_chat_template.jinja`, `LICENSE`, `NOTICE`, and `ATTRIBUTION_AUDIT.md`.
+- **Remaining v1 step:** Run `colab/SubToken_HF_Upload_CPU.ipynb` (free CPU, `0` Colab units) to upload the two large GGUF binaries (`SubParam-9G-dKL.gguf` `9.00 GiB` + `SubParam-Max-9.8G.gguf` `9.82 GiB`) directly from Google Drive.
