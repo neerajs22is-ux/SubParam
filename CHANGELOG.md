@@ -573,3 +573,20 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
   - Created `release/subparam_hero_banner.svg` (`1200x340` dark-obsidian/amber/teal editorial banner with 4 verified KPI cards and `blk.1..20` sensitivity bar strip; visually verified via headless Chrome `hero_banner.png`, zero overlaps).
   - Updated `README.md` with centered `# SubToken - SubParam` hero block, Hugging Face + Release + Stars + CI + Colab Shields.io badges, and a 4-tier **Will It Run on Your Hardware?** compatibility matrix (`6 GB` / `12 GB` / `16-24 GB` / `16 GB+ Apple Silicon`).
   - Updated `.github/workflows/ci.yml` to validate all 5 SVGs and updated `v1.0.0` GitHub Release notes with the live HF link.
+
+
+## 2026-12-30 — Deep Pattern Mining (377 Posts) & Platform-by-Platform Launch Post Pack
+- **Goal:** Mine engagement/discussion/conversion patterns across the 377-item corpus and draft copy-edited, virality-checked posts for every target platform.
+- **Files created:** `release/PLATFORM_LAUNCH_POSTS.md` (pattern analysis + 16 tailored platform post drafts + 4-Judge LinkedIn virality scoreboard: `4/4 PASS`).
+- **Files updated:** `PROGRESS.md`, `CHANGELOG.md`.
+- **Key mined patterns:**
+  - HN (`n=117`): titles with digits earn `83.0` vs `43.8` mean pts; `7–10` words peak (`88.8` mean); hardware-specific lifts median `3.0 → 11.0`; first-person lifts discussion ratio to `0.39`.
+  - Dev.to (`n=122`): `11–20` min deep-dives hit median `10.0` reactions vs `0.5` for `1–4` min (`20×`); `#llamacpp` (`11.0`) / `#cuda` (`10.0`) / `#ollama` (`4.0`) massively outperform `#gguf` (`0.0`) and `#quantization` (`0.0`).
+  - HF (`n=103`): original BharatGen repos convert `55–96` likes/1K dl vs `0.01–1.7` for bulk auto-quants.
+  - GitHub (`n=35`): `MoE`-specific repos hit median `1,505` stars; exact hardware/RAM/VRAM specs hit median `829` stars.
+
+
+## 2026-12-30 — Editorial Luxury Hero Banner Redesign + Top-Repo Benchmarked GitHub About
+- **Skill used:** `high-end-visual-design` (Editorial Luxury + Editorial Split + Double-Bezel architecture).
+- **Redesigned `release/subparam_hero_banner.svg`:** Replaced dark neon SaaS banner with a warm archival parchment (`#FDFBF7`) Double-Bezel monograph plate (`#EFEAE0` outer shell, subtle fractal paper grain, editorial serif `SubParam by SubToken`, 3 hairline Swiss metrics, and a recessed `FIG. 01 · LAYER SENSITIVITY` `blk.1-20` specimen). Visually verified via headless Chrome (`hero_banner_v3.png`, zero overlaps).
+- **Benchmarked top 8 AI GitHub repos (`unsloth`, `llama.cpp`, `vllm`, `nanoGPT`, `ollama`, `Kimi-K2`, `transformers`)** and tightened GitHub About to 145 chars: `Run BharatGen's 17B Param2 MoE in 9.00 GiB on laptops and single GPUs. dKL-probed GGUFs, 22-language evals, and live power telemetry by SubToken.`
