@@ -2,7 +2,15 @@
 
 **Pushing Indian open-weight AI to the efficiency frontier: smaller, faster, and rigorously measured.**
 
-[Download SubParam](https://huggingface.co/<YOUR_HF_ORG>/SubParam-17B-A2.4B-GGUF) · [Model Card](release/MODEL_CARD.md) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Benchmarks](BENCHMARKS.md) · [Attribution Audit](release/ATTRIBUTION_AUDIT.md) · [Raw Logs](results/) · [Roadmap](PLAN.md) · [BharatGen](https://bharatgen.com)
+[![CI](https://img.shields.io/github/actions/workflow/status/neerajs22is-ux/SubParam/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/neerajs22is-ux/SubParam/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-2E7D32?style=flat-square)](LICENSE)
+[![Base Model](https://img.shields.io/badge/Base-BharatGen_Param2--17B--A2.4B-1E3A8A?style=flat-square)](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking)
+[![Size](https://img.shields.io/badge/SubParam--9G--dKL-9.00_GiB_(-72.3%25)-B45309?style=flat-square)](#downloads-2-builds-simple-choice)
+[![Evals](https://img.shields.io/badge/Evaluated-29%2C296_Rows-0F766E?style=flat-square)](results/)
+[![Languages](https://img.shields.io/badge/Indic_Languages-22-4338CA?style=flat-square)](#what-indian-scripts-actually-cost)
+[![Open in Colab](https://img.shields.io/badge/Colab-Reproduce_Gate_1-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/neerajs22is-ux/SubParam/blob/main/colab/SubToken_L4_Gate1_DKL.ipynb)
+
+[Download SubParam](https://huggingface.co/<YOUR_HF_ORG>/SubParam-17B-A2.4B-GGUF) · [Model Card](release/MODEL_CARD.md) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Benchmarks](BENCHMARKS.md) · [Attribution Audit](release/ATTRIBUTION_AUDIT.md) · [Raw Logs](results/) · [Roadmap](PLAN.md) · [Contribute](CONTRIBUTING.md) · [BharatGen](https://bharatgen.com)
 
 SubToken is an open research initiative building reproducible compression, evaluation, and energy-benchmarking pipelines for sovereign Indian models. Every release ships with clean single-source lineage, full per-language scores, real GPU Watt/Joule telemetry, and raw JSON logs so every number can be checked directly.
 
@@ -36,10 +44,12 @@ Two clean builds on Hugging Face so you do not have to guess across ten files. B
 llama-server -m SubParam-9G-dKL.gguf -ngl 99 -ctk q4_0 -ctv q4_0 -fa on -lm auto --jinja --no-reasoning-preserve
 ```
 
-*Copy-paste snippets for `huggingface_hub`, `llama-cpp-python`, and LM Studio live in [`release/MODEL_CARD.md`](release/MODEL_CARD.md). `S2_8.2gib` (`8.196 GiB`) is kept as a research/causal-control build only (no `tier_F` run), and `P1_conservative` (`9.18 GiB`, `65.00%` `IFEval` on `tier_P`) is documented in `results/`.*
+> [!TIP]
+> **6 GB laptop GPU?** Add `-ncmoe 12` and keep `-lm auto` (`48.3 tok/s` at `23.0 W` on RTX 4050; `-lm none` crashes `mmq.cu:311` on 6 GB VRAM). Copy-paste snippets for `huggingface_hub`, `llama-cpp-python`, and LM Studio live in [`release/MODEL_CARD.md`](release/MODEL_CARD.md). `S2_8.2gib` (`8.196 GiB`) is kept as a research/causal-control build only (no `tier_F` run), and `P1_conservative` (`9.18 GiB`, `65.00%` `IFEval` on `tier_P`) is documented in `results/`.
 
 ---
 
+> [!IMPORTANT]
 > **Built on BharatGen's Architecture:** Running a 17.4B model at `48-121 tok/s` on consumer hardware is possible because of BharatGen's base design: Hybrid MoE (`17.4B` total / `2.4B` active, `64` routed + `2` shared experts), a compact 8-head GQA KV cache (`~42 KB/token`), and `~22.5T` tokens of 22-language pretraining. `Param2-17B-A2.4B-Thinking` was released openly under Apache 2.0 as an early post-training checkpoint for downstream adaptation by the DST / MeitY IndiaAI consortium anchored at IIT Bombay (alongside IIT Madras, IIIT Hyderabad, IIT Kanpur, IIT Hyderabad, IIT Mandi, IIM Indore, IIIT Delhi, and IIT Kharagpur).
 
 ### Baseline Comparison
@@ -130,14 +140,16 @@ Quantization keeps the exact same 128K tokenizer, so tokens per word stay identi
 <summary><strong>Repo Map & 3-Command Local Verification (Click to Expand)</strong></summary>
 
 ```text
-SubToken/
-├── LICENSE    # Apache License 2.0
-├── configs/   # Fixed Param2 chat template
-├── evals/     # Frozen suites (tier_L=1,040, tier_P=3,140, tier_F=9,788)
-├── scripts/   # Patcher, runners, 25/25 IFEval grader, upstream audit, report generator & tests
-├── colab/     # L4 notebooks (pinned commit, auto-unassign built in)
-├── results/   # Raw JSON/JSONL/MD outputs & server logs (incl. ifeval_strict_ggufs.json)
-└── release/   # HF model card, LICENSE, NOTICE, ATTRIBUTION_AUDIT.md, 4 editorial SVGs & auto-tables
+SubParam/ (by SubToken)
+├── LICENSE          # Apache License 2.0
+├── CITATION.cff     # Native GitHub "Cite this repository" metadata
+├── CONTRIBUTING.md  # Hardware telemetry & model request guide
+├── configs/         # Fixed Param2 chat template
+├── evals/           # Frozen suites (tier_L=1,040, tier_P=3,140, tier_F=9,788)
+├── scripts/         # Patcher, runners, 25/25 IFEval grader, upstream audit, report generator & tests
+├── colab/           # L4 notebooks & free CPU HF uploader (pinned commit, auto-unassign built in)
+├── results/         # Raw JSON/JSONL/MD outputs & server logs (incl. ifeval_strict_ggufs.json)
+└── release/         # HF model card, LICENSE, NOTICE, ATTRIBUTION_AUDIT.md, 4 editorial SVGs & auto-tables
 ```
 ```bash
 python -m unittest discover -s scripts/tests -v   # 14/14 unit & idempotency tests

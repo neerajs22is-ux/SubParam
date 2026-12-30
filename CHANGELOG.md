@@ -554,3 +554,14 @@ Append-only log of substantive turns. Rotate older entries verbatim to `docs/arc
 - **Links updated:** Replaced `<YOUR_GH>` and `<GITHUB_REPO_URL>` with `neerajs22is-ux` / `https://github.com/neerajs22is-ux/SubToken` in `release/MODEL_CARD_TEMPLATE.md` (regenerated `release/MODEL_CARD.md`) and `release/LAUNCH_POST_DRAFT.md`.
 - **Hugging Face uploader created:** `colab/SubToken_HF_Upload_CPU.ipynb` (1-cell **FREE CPU** notebook, `0` Colab compute units) clones `neerajs22is-ux/SubToken`, stamps the live HF namespace into `MODEL_CARD.md` → `README.md`, and uploads both winning GGUFs (`SubParam-9G-dKL.gguf` + `SubParam-Max-9.8G.gguf`) plus all 4 SVGs, `param2_chat_template.jinja`, `LICENSE`, `NOTICE`, and `ATTRIBUTION_AUDIT.md` straight from Google Drive.
 - **Checks (verbatim):** `generate_release_report.py` OK; `python -m unittest discover -s c:\SubToken\scripts\tests -v` → `Ran 14 tests in 1.293s — OK`; `SECRET_SCAN_CLEAN`; `gh repo create SubToken --public --source=. --remote=origin --push` → `branch 'main' set up to track 'origin/main'`.
+
+
+## 2026-12-30 — Renamed GitHub Repo to `SubParam` (Under SubToken Umbrella) + Added GitHub Polish & `v1.0.0` Release
+- **Skills used:** `github-profile-optimization`, `archive-and-freshness`.
+- **Repo renamed:** `neerajs22is-ux/SubToken` -> **`https://github.com/neerajs22is-ux/SubParam`** (so `SubToken` acts as the umbrella initiative and each compressed model gets its own clean repository: `SubParam`, next `SubPatram`).
+- **GitHub About & native features added:**
+  - Updated About description, clickable Model Card homepage link, and 12 discoverable topics (`gguf`, `llama-cpp`, `quantization`, `moe`, `indic-ai`, `indian-languages`, `bharatgen`, `llm-optimization`, `benchmarking`, `open-weights`, `subtoken`, `apache-2-0`).
+  - Added `CITATION.cff` (activates GitHub's native "Cite this repository" sidebar widget), `.github/workflows/ci.yml` (runs 14 unit tests + 4 SVG XML validations on every push/PR), `.github/ISSUE_TEMPLATE/{model_request,bug_report}.md`, `.github/PULL_REQUEST_TEMPLATE.md`, and `CONTRIBUTING.md`.
+  - Upgraded `README.md` with restrained `flat-square` Shields.io badges (CI, Apache 2.0, Base Model, Size, Evals, 22 Indic Languages, Open in Colab) and GitHub-native `> [!TIP]` / `> [!IMPORTANT]` callout boxes while keeping the locked `# SubToken` hero, `0` em-dashes, and `0` AI clichés.
+  - Updated all GitHub links to `neerajs22is-ux/SubParam` across `release/MODEL_CARD_TEMPLATE.md` -> regenerated `release/MODEL_CARD.md`, `release/LAUNCH_POST_DRAFT.md`, and `colab/SubToken_HF_Upload_CPU.ipynb`.
+  - Created GitHub Release **`v1.0.0`** with release notes and SHA-256 verification summary.

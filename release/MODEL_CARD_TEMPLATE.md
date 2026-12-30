@@ -31,7 +31,7 @@ language:
 
 # SubParam-17B-A2.4B-GGUF
 
-[Downloads](#downloads-2-builds-simple-choice) · [Run in 60s](#run-it-in-60-seconds) · [GitHub Repo](https://github.com/neerajs22is-ux/SubToken) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Attribution Audit](ATTRIBUTION_AUDIT.md) · [Raw Logs](https://github.com/neerajs22is-ux/SubToken/tree/main/results) · [BharatGen](https://bharatgen.com)
+[Downloads](#downloads-2-builds-simple-choice) · [Run in 60s](#run-it-in-60-seconds) · [GitHub Repo](https://github.com/neerajs22is-ux/SubParam) · [Original Model](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking) · [Attribution Audit](ATTRIBUTION_AUDIT.md) · [Raw Logs](https://github.com/neerajs22is-ux/SubParam/tree/main/results) · [BharatGen](https://bharatgen.com)
 
 > **Built on BharatGen's Architecture:** Fast local inference on a 17.4B model is possible because of BharatGen's base design: Hybrid MoE (`17.4B` total / `2.4B` active, `64` routed + `2` shared experts), a compact 8-head GQA KV cache (`~42 KB/token`), and `~22.5T` tokens of 22-language pretraining. `Param2-17B-A2.4B-Thinking` was released openly under Apache 2.0 as an early post-training checkpoint for downstream adaptation by the DST / MeitY IndiaAI consortium anchored at IIT Bombay (alongside IIT Madras, IIIT Hyderabad, IIT Kanpur, IIT Hyderabad, IIT Mandi, IIM Indore, IIIT Delhi, and IIT Kharagpur). *Independent release by SubToken; not affiliated with or endorsed by BharatGen.*
 

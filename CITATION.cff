@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "SubParam: dKL-Probed Mixed-Precision GGUF & Indic Evaluation Pack for BharatGen Param2-17B-A2.4B-Thinking"
+message: "If you use SubParam weights, evaluation logs, or sensitivity findings, please cite both SubToken and BharatGen's upstream Param2 release."
+type: software
+authors:
+  - name: "SubToken"
+repository-code: "https://github.com/neerajs22is-ux/SubParam"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - gguf
+  - llama-cpp
+  - quantization
+  - mixture-of-experts
+  - indic-ai
+  - bharatgen
+  - subtoken
+references:
+  - type: software
+    title: "Param2-17B-A2.4B-Thinking"
+    authors:
+      - name: "BharatGen"
+    url: "https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking"
+    license: Apache-2.0

@@ -39,6 +39,6 @@ Links in the first comment. What are you seeing quantizing Indic MoEs?
 
 Downloads (2 clearly labeled builds), full technical tables (dual-domain KLD, long-context KV benchmarks, exact 25/25 IFEval, and Watts/Joules), and copy-paste run commands (Hugging Face, Apache 2.0): <HF_REPO_URL>
 
-Code, Colab notebooks, Attribution Audit, and raw JSON logs (GitHub): https://github.com/neerajs22is-ux/SubToken
+Code, Colab notebooks, Attribution Audit, and raw JSON logs (GitHub): https://github.com/neerajs22is-ux/SubParam
 
 Credit to BharatGen (DST / MeitY IndiaAI consortium) for releasing Param2-17B-A2.4B-Thinking under Apache 2.0. Independent project; not affiliated with or endorsed by BharatGen.
